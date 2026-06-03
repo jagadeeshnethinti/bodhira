@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bodhira LMS — 04 · AI Features</title>
+<link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+
+<div class="page-header">
+  <div class="logo">
+    <div class="logo-mark">🤖</div>
+    <div>
+      <h1>04 · AI Features</h1>
+      <p>4 screens — AI doubt solver, chat &amp; smart search</p>
+    </div>
+  </div>
+  <a class="back-link" href="index.html">← All modules</a>
+</div>
+
+<div class="module-nav">
+  <a href="index.html">Home</a>
+  <a href="01-auth.html">01 Auth</a>
+  <a href="02-student-home.html">02 Student Home</a>
+  <a href="03-student-learning.html">03 Learning</a>
+  <a href="04-student-ai.html" class="active">04 AI Features</a>
+  <a href="05-student-quiz.html">05 Quiz</a>
+  <a href="06-student-profile.html">06 Profile</a>
+  <a href="07-teacher.html">07 Teacher</a>
+  <a href="08-parent.html">08 Parent</a>
+  <a href="09-admin.html">09 Admin</a>
+  <a href="10-superadmin.html">10 Super Admin</a>
+  <a href="11-content.html">11 Content</a>
+  <a href="12-settings.html">12 Settings</a>
+</div>
+
+<div class="screens-grid">
+
+  <!-- 4.1 AI DOUBT SOLVER -->
+  <div class="screen-wrap">
+    <div class="screen-label">4.1 AI Doubt Solver</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar dark" style="background:transparent;"><span class="time" style="color:#fff;">9:41</span><span class="icons" style="color:#fff;"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <!-- Indigo topbar -->
+        <div style="background:linear-gradient(135deg,#C49560,#A87840);padding:10px 14px 14px;display:flex;align-items:center;gap:10px;">
+          <div class="icon-btn" style="color:#fff;"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <div style="flex:1;">
+            <div style="font-size:14px;font-weight:800;color:#fff;display:flex;align-items:center;gap:6px;">
+              Bodhira AI
+              <div style="width:7px;height:7px;border-radius:50%;background:#06B6D4;"></div>
+            </div>
+            <div style="font-size:10px;color:rgba(255,255,255,.75);">Online · Responding instantly</div>
+          </div>
+          <span class="chip" style="background:rgba(255,255,255,.2);color:#fff;font-size:9px;border:1px solid rgba(255,255,255,.3);">Chemistry</span>
+        </div>
+        <!-- Chat messages -->
+        <div class="chat-messages" style="flex:1;overflow:hidden;padding:12px 12px 8px;display:flex;flex-direction:column;gap:8px;">
+          <!-- User bubble -->
+          <div class="msg-bubble out">Can you explain SN1 vs SN2 reaction mechanism?</div>
+          <!-- AI bubble -->
+          <div class="msg-bubble ai">
+            <div style="font-size:10px;font-weight:700;color:var(--primary);margin-bottom:5px;">🤖 Bodhira AI</div>
+            Great question! Let me break this down for you.<br/><br/>
+            <b>SN1 Reaction:</b><br/>
+            • Two-step mechanism<br/>
+            • Forms carbocation intermediate<br/><br/>
+            <b>SN2 Reaction:</b><br/>
+            • One-step (concerted) mechanism<br/>
+            • Backside attack by nucleophile<br/><br/>
+            <b>💡 Key Difference:</b> SN1 rate depends only on substrate concentration, while SN2 rate depends on both substrate and nucleophile.
+          </div>
+          <!-- AI tip -->
+          <div class="msg-bubble ai" style="font-size:11px;">
+            Try the practice set for Chapter 5 — I've prepared 10 questions on this topic! 🎯
+          </div>
+          <!-- User bubble -->
+          <div class="msg-bubble out">What about stereochemistry?</div>
+          <!-- Typing dots -->
+          <div class="msg-bubble ai" style="padding:10px 14px;">
+            <div class="typing-dots"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+        <!-- Quick chips -->
+        <div style="padding:6px 12px;display:flex;gap:6px;overflow-x:auto;flex-shrink:0;">
+          <span class="chip chip-primary" style="white-space:nowrap;font-size:10px;">Give example</span>
+          <span class="chip chip-gray" style="white-space:nowrap;font-size:10px;">Show diagram</span>
+          <span class="chip chip-gray" style="white-space:nowrap;font-size:10px;">Practice questions</span>
+        </div>
+        <!-- Chat input -->
+        <div class="chat-input">
+          <div class="chat-attach">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+          </div>
+          <div class="chat-textbox">Type your doubt...</div>
+          <div class="chat-send">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4.2 AI CHAT ASSISTANT -->
+  <div class="screen-wrap">
+    <div class="screen-label">4.2 AI Chat Assistant</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar dark" style="background:transparent;"><span class="time" style="color:#fff;">9:41</span><span class="icons" style="color:#fff;"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div style="background:linear-gradient(135deg,#A87840,#06B6D4);padding:10px 14px 14px;">
+          <div style="font-size:15px;font-weight:800;color:#fff;">Bodhira Assistant</div>
+          <span style="background:rgba(255,255,255,.2);color:#fff;font-size:9px;font-weight:700;padding:2px 7px;border-radius:999px;border:1px solid rgba(255,255,255,.3);">AI Powered</span>
+        </div>
+        <div class="chat-messages" style="flex:1;overflow:hidden;padding:12px;display:flex;flex-direction:column;gap:8px;">
+          <!-- Welcome card -->
+          <div class="ai-suggest">
+            <div style="display:flex;align-items:flex-start;gap:8px;">
+              <div style="font-size:20px;">🤖</div>
+              <div class="txt-sm" style="line-height:1.5;">Hi Arjun! 👋 I'm your personal AI learning assistant. I can help you with doubts, study plans, and more.</div>
+            </div>
+          </div>
+          <!-- Capability cards -->
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;">
+            <div style="background:#FDF4E8;border-radius:10px;padding:8px;text-align:center;">
+              <div style="font-size:18px;margin-bottom:3px;">🧠</div>
+              <div style="font-size:9px;font-weight:700;color:var(--primary);">Explain concepts</div>
+            </div>
+            <div style="background:#F0FDF4;border-radius:10px;padding:8px;text-align:center;">
+              <div style="font-size:18px;margin-bottom:3px;">📅</div>
+              <div style="font-size:9px;font-weight:700;color:var(--success);">Study plan</div>
+            </div>
+            <div style="background:#FDF4FF;border-radius:10px;padding:8px;text-align:center;">
+              <div style="font-size:18px;margin-bottom:3px;">✏️</div>
+              <div style="font-size:9px;font-weight:700;color:var(--accent);">Practice quiz</div>
+            </div>
+          </div>
+          <!-- Chat messages -->
+          <div class="msg-bubble out" style="font-size:11px;">Make me a 7-day study plan for Physics exam</div>
+          <div class="msg-bubble ai" style="font-size:11px;">
+            <div style="font-size:10px;font-weight:700;color:var(--primary);margin-bottom:4px;">📅 Your 7-Day Physics Study Plan</div>
+            <b>Day 1–2:</b> Electrostatics (Ch 7–8)<br/>
+            <b>Day 3:</b> Current Electricity<br/>
+            <b>Day 4:</b> Magnetism (Ch 10–11)<br/>
+            <b>Day 5:</b> Optics &amp; Wave Theory<br/>
+            <b>Day 6:</b> Modern Physics<br/>
+            <b>Day 7:</b> Revision + Mock Test 🎯
+          </div>
+        </div>
+        <div class="chat-input">
+          <div class="chat-attach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg></div>
+          <div class="chat-textbox">Ask me anything...</div>
+          <div class="chat-send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4.3 SMART SEARCH -->
+  <div class="screen-wrap">
+    <div class="screen-label">4.3 Smart Search</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span class="txt-lg bold">Search</span>
+          <div style="width:36px;"></div>
+        </div>
+        <div class="screen-body">
+          <!-- Search bar focused -->
+          <div class="search-bar mb-12" style="border:1.5px solid var(--primary);box-shadow:0 0 0 3px rgba(196,149,96,.1);">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <div style="flex:1;font-size:13px;font-weight:600;color:var(--text);">Coulomb's Law</div>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </div>
+          <div class="filter-strip mb-12">
+            <div class="filter-chip active">All</div>
+            <div class="filter-chip">Videos</div>
+            <div class="filter-chip">Notes</div>
+            <div class="filter-chip">Quizzes</div>
+            <div class="filter-chip">Teachers</div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+            <div class="txt-md bold">Results for "Coulomb's Law"</div>
+            <div class="txt-sm text-primary semi">24 results</div>
+          </div>
+          <!-- Results -->
+          <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:14px;">
+            <div class="card" style="padding:10px;">
+              <div style="display:flex;gap:10px;align-items:center;">
+                <div style="width:40px;height:40px;border-radius:10px;background:#ECFDF5;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;">🎥</div>
+                <div style="flex:1;">
+                  <div style="font-size:12px;font-weight:700;">Coulomb's Law — Full Explanation</div>
+                  <div class="txt-xs text-2">Physics · Ch 7 · 24 min</div>
+                </div>
+                <span class="chip chip-success" style="font-size:9px;">Video</span>
+              </div>
+            </div>
+            <div class="card" style="padding:10px;">
+              <div style="display:flex;gap:10px;align-items:center;">
+                <div style="width:40px;height:40px;border-radius:10px;background:#FDF4E8;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;">📄</div>
+                <div style="flex:1;">
+                  <div style="font-size:12px;font-weight:700;">Coulomb's Law — Detailed Notes PDF</div>
+                  <div class="txt-xs text-2">Physics · Ch 7 · 18 pages</div>
+                </div>
+                <span class="chip chip-primary" style="font-size:9px;">Notes</span>
+              </div>
+            </div>
+            <div class="card" style="padding:10px;">
+              <div style="display:flex;gap:10px;align-items:center;">
+                <div style="width:40px;height:40px;border-radius:10px;background:#FDF4FF;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;">✏️</div>
+                <div style="flex:1;">
+                  <div style="font-size:12px;font-weight:700;">Coulomb's Law Practice Quiz</div>
+                  <div class="txt-xs text-2">Physics · 15 questions · 20 min</div>
+                </div>
+                <span class="chip chip-accent" style="font-size:9px;">Quiz</span>
+              </div>
+            </div>
+          </div>
+          <!-- AI Suggestions -->
+          <div style="font-size:12px;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:6px;">
+            🤖 AI Suggestions
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <span class="chip chip-primary">Electric Field</span>
+            <span class="chip chip-cyan">Gauss's Law</span>
+            <span class="chip chip-gray">Electrostatic Potential</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4.4 AI RECOMMENDATIONS -->
+  <div class="screen-wrap">
+    <div class="screen-label">4.4 AI Recommendations</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <span class="txt-lg bold">For You</span>
+          <div class="icon-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div>
+        </div>
+        <div class="screen-body">
+          <!-- AI Analysis banner -->
+          <div class="ai-suggest mb-12">
+            <div style="display:flex;align-items:flex-start;gap:8px;">
+              <div style="font-size:18px;">📊</div>
+              <div>
+                <div style="font-size:11px;font-weight:700;color:var(--primary);margin-bottom:2px;">AI Analysis Complete</div>
+                <div class="txt-sm" style="line-height:1.4;">Based on your recent activity and weak areas, here's your personalised plan.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Weak Areas -->
+          <div class="txt-md bold mb-8">Weak Areas</div>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:14px;">
+            <div class="card" style="padding:10px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                <div style="font-size:12px;font-weight:700;">⚗️ Organic Chemistry</div>
+                <span class="chip chip-danger" style="font-size:9px;">34% score</span>
+              </div>
+              <div class="progress-wrap" style="height:4px;"><div class="progress-fill" style="width:34%;background:var(--danger);"></div></div>
+            </div>
+            <div class="card" style="padding:10px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                <div style="font-size:12px;font-weight:700;">📐 Calculus</div>
+                <span class="chip chip-warning" style="font-size:9px;">52% score</span>
+              </div>
+              <div class="progress-wrap" style="height:4px;"><div class="progress-fill warning" style="width:52%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Recommended -->
+          <div class="txt-md bold mb-8">Recommended For You</div>
+          <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:14px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:#F8FAFC;border-radius:10px;border:1px solid var(--border);">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div style="font-size:16px;">⚗️</div>
+                <div><div class="txt-xs bold">SN1 &amp; SN2 Mechanisms</div><div class="txt-xs text-3">Chemistry · 18 min</div></div>
+              </div>
+              <button class="btn btn-primary btn-sm" style="font-size:9px;padding:4px 8px;">Start</button>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:#F8FAFC;border-radius:10px;border:1px solid var(--border);">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div style="font-size:16px;">📐</div>
+                <div><div class="txt-xs bold">Integration by Parts</div><div class="txt-xs text-3">Maths · 25 min</div></div>
+              </div>
+              <button class="btn btn-primary btn-sm" style="font-size:9px;padding:4px 8px;">Start</button>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:#F8FAFC;border-radius:10px;border:1px solid var(--border);">
+              <div style="display:flex;align-items:center;gap:8px;">
+                <div style="font-size:16px;">✏️</div>
+                <div><div class="txt-xs bold">Chemistry Practice Quiz</div><div class="txt-xs text-3">10 questions · 15 min</div></div>
+              </div>
+              <button class="btn btn-accent btn-sm" style="font-size:9px;padding:4px 8px;">Start</button>
+            </div>
+          </div>
+
+          <!-- Study Streak -->
+          <div class="txt-md bold mb-8">Study Streak 🔥</div>
+          <div style="display:flex;gap:6px;justify-content:space-between;">
+            <div style="text-align:center;">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);margin:0 auto 3px;"></div>
+              <div style="font-size:9px;color:var(--text-3);">M</div>
+            </div>
+            <div style="text-align:center;">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);margin:0 auto 3px;"></div>
+              <div style="font-size:9px;color:var(--text-3);">T</div>
+            </div>
+            <div style="text-align:center;">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);margin:0 auto 3px;"></div>
+              <div style="font-size:9px;color:var(--text-3);">W</div>
+            </div>
+            <div style="text-align:center;">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);margin:0 auto 3px;"></div>
+              <div style="font-size:9px;color:var(--text-3);">T</div>
+            </div>
+            <div style="text-align:center;">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);margin:0 auto 3px;"></div>
+              <div style="font-size:9px;color:var(--text-3);">F</div>
+            </div>
+            <div style="text-align:center;">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--primary);margin:0 auto 3px;"></div>
+              <div style="font-size:9px;color:var(--text-3);">S</div>
+            </div>
+            <div style="text-align:center;">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--border);margin:0 auto 3px;"></div>
+              <div style="font-size:9px;color:var(--text-3);">S</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="assets/download.js"></script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bodhira LMS — UI Screen Library</title>
+<link rel="stylesheet" href="assets/styles.css"/>
+<style>
+  .hero-index {
+    max-width:1400px; margin:0 auto 32px;
+    background: linear-gradient(135deg, #1A0A0C 0%, #2A0E13 45%, #3D1520 75%, #52202E 100%);
+    border-radius:22px; padding:48px 48px 40px;
+    color:#fff; position:relative; overflow:hidden;
+    box-shadow: 0 24px 60px rgba(196,149,96,.28), 0 6px 16px rgba(42,14,19,.14);
+  }
+  .hero-index::before { content:""; position:absolute; inset:0; background:radial-gradient(80% 60% at 100% 0%, rgba(196,149,96,.35), transparent 55%); pointer-events:none; }
+  .hero-index::after  { content:""; position:absolute; inset:0; background:radial-gradient(50% 60% at 0% 100%, rgba(6,182,212,.18), transparent 60%); pointer-events:none; }
+  .hero-index > * { position:relative; z-index:1; }
+  .module-cards { max-width:1400px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:20px; }
+  .mod-card {
+    background:#fff; border-radius:18px; padding:24px;
+    border:1px solid var(--border); text-decoration:none; color:var(--text);
+    transition: transform .2s, box-shadow .2s, border-color .2s;
+    display:flex; flex-direction:column; gap:10px;
+  }
+  .mod-card:hover { transform:translateY(-3px); box-shadow:var(--shadow-lg); border-color:rgba(196,149,96,.25); }
+  .mod-icon { width:52px; height:52px; border-radius:14px; display:flex; align-items:center; justify-content:center; font-size:24px; margin-bottom:4px; }
+  .mod-count { font-size:11px; font-weight:600; color:var(--text-3); letter-spacing:.3px; }
+  .mod-title { font-size:17px; font-weight:700; }
+  .mod-desc { font-size:12px; color:var(--text-2); line-height:1.5; }
+  .mod-screens { display:flex; flex-wrap:wrap; gap:4px; margin-top:6px; }
+  .mod-screens span { font-size:10px; padding:3px 8px; border-radius:999px; background:var(--bg); color:var(--text-2); font-weight:500; }
+  .stats-row { display:flex; gap:32px; margin-top:28px; }
+  .stat-item { display:flex; flex-direction:column; gap:4px; }
+  .stat-item .num { font-size:32px; font-weight:900; letter-spacing:-0.03em; font-family:'Poppins',sans-serif; }
+  .stat-item .lbl { font-size:12px; opacity:.75; font-weight:500; }
+</style>
+</head>
+<body>
+
+<div class="hero-index">
+  <div style="display:flex;align-items:center;gap:16px;margin-bottom:20px;">
+    <div style="width:60px;height:60px;border-radius:18px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.2);display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 0 24px rgba(196,149,96,.3);">🧠</div>
+    <div>
+      <div style="font-size:11px;font-weight:600;letter-spacing:3px;opacity:.7;margin-bottom:4px;">AI-POWERED EDTECH</div>
+      <h1 style="font-size:38px;font-weight:900;letter-spacing:-0.03em;font-family:'Poppins',sans-serif;line-height:1;">Bodhira LMS</h1>
+    </div>
+  </div>
+  <p style="font-size:16px;opacity:.85;max-width:560px;line-height:1.6;">Complete mobile app UI screen library — 58 screens across 12 modules. Production-ready designs for iOS/Android development.</p>
+  <div class="stats-row">
+    <div class="stat-item"><div class="num">58</div><div class="lbl">Screens</div></div>
+    <div class="stat-item"><div class="num">12</div><div class="lbl">Modules</div></div>
+    <div class="stat-item"><div class="num">5</div><div class="lbl">User Roles</div></div>
+    <div class="stat-item"><div class="num">1</div><div class="lbl">Design System</div></div>
+  </div>
+</div>
+
+<div class="module-nav" style="max-width:1400px;margin:0 auto 28px;">
+  <span style="font-size:12px;font-weight:600;color:var(--text-2);padding:9px 4px;">Jump to module →</span>
+  <a href="01-auth.html">01 Auth</a>
+  <a href="02-student-home.html">02 Student Home</a>
+  <a href="03-student-learning.html">03 Learning</a>
+  <a href="04-student-ai.html">04 AI Features</a>
+  <a href="05-student-quiz.html">05 Quiz &amp; Assign</a>
+  <a href="06-student-profile.html">06 Profile &amp; Progress</a>
+  <a href="07-teacher.html">07 Teacher</a>
+  <a href="08-parent.html">08 Parent</a>
+  <a href="09-admin.html">09 School Admin</a>
+  <a href="10-superadmin.html">10 Super Admin</a>
+  <a href="11-content.html">11 Content Mgmt</a>
+  <a href="12-settings.html">12 Settings &amp; More</a>
+</div>
+
+<div class="module-cards">
+
+  <a class="mod-card" href="01-auth.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#FDF4E8,#F0E0C8);">🔐</div>
+    <div class="mod-count">MODULE 01 · 6 SCREENS</div>
+    <div class="mod-title">Authentication</div>
+    <div class="mod-desc">Splash, welcome, login, signup, OTP verification, and role selection flow.</div>
+    <div class="mod-screens">
+      <span>Splash</span><span>Welcome</span><span>Login</span><span>Signup</span><span>OTP</span><span>Role Select</span>
+    </div>
+  </a>
+
+  <a class="mod-card" href="02-student-home.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#ECFDF5,#A7F3D0);">🏠</div>
+    <div class="mod-count">MODULE 02 · 5 SCREENS</div>
+    <div class="mod-title">Student Home</div>
+    <div class="mod-desc">Dashboard, subjects, chapters, continue learning, and recently viewed.</div>
+    <div class="mod-screens">
+      <span>Dashboard</span><span>Continue Learning</span><span>Subjects</span><span>Chapters</span><span>Recent</span>
+    </div>
+  </a>
+
+  <a class="mod-card" href="03-student-learning.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#ECFEFF,#CFFAFE);">📚</div>
+    <div class="mod-count">MODULE 03 · 4 SCREENS</div>
+    <div class="mod-title">Learning</div>
+    <div class="mod-desc">Lesson page, video player with controls, PDF notes viewer, and discussion forum.</div>
+    <div class="mod-screens">
+      <span>Lesson</span><span>Video Player</span><span>PDF Notes</span><span>Discussion</span>
+    </div>
+  </a>
+
+  <a class="mod-card" href="04-student-ai.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#FDF4E8,#F5E8D4);">🤖</div>
+    <div class="mod-count">MODULE 04 · 4 SCREENS</div>
+    <div class="mod-title">AI Features</div>
+    <div class="mod-desc">AI Doubt Solver, AI chat assistant, smart search, and recommendations.</div>
+    <div class="mod-screens">
+      <span>AI Doubt</span><span>AI Chat</span><span>Smart Search</span><span>AI Recommendations</span>
+    </div>
+  </a>
+
+  <a class="mod-card" href="05-student-quiz.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#FFFBEB,#FDE68A);">✏️</div>
+    <div class="mod-count">MODULE 05 · 4 SCREENS</div>
+    <div class="mod-title">Quiz &amp; Assignments</div>
+    <div class="mod-desc">Interactive quiz, results with analytics, assignment submission, and progress tracking.</div>
+    <div class="mod-screens">
+      <span>Quiz</span><span>Quiz Results</span><span>Assignment</span><span>Progress</span>
+    </div>
+  </a>
+
+  <a class="mod-card" href="06-student-profile.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#FEF3C7,#FDE68A);">🏆</div>
+    <div class="mod-count">MODULE 06 · 4 SCREENS</div>
+    <div class="mod-title">Profile &amp; Achievements</div>
+    <div class="mod-desc">Achievement badges, weak areas analytics, student profile, and notification center.</div>
+    <div class="mod-screens">
+      <span>Achievements</span><span>Analytics</span><span>Profile</span><span>Notifications</span>
+    </div>
+  </a>
+
+  <a class="mod-card" href="07-teacher.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#EFF6FF,#BFDBFE);">👨‍🏫</div>
+    <div class="mod-count">MODULE 07 · 5 SCREENS</div>
+    <div class="mod-title">Teacher Module</div>
+    <div class="mod-desc">Teacher dashboard, student analytics, assignment reviews, quiz analytics, and reports.</div>
+    <div class="mod-screens">
+      <span>Dashboard</span><span>Analytics</span><span>Assignments</span><span>Quiz</span><span>Reports</span>
+    </div>
+  </a>
+
+  <a class="mod-card" href="08-parent.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#FDF4FF,#F5D0FE);">👨‍👩‍👧</div>
+    <div class="mod-count">MODULE 08 · 5 SCREENS</div>
+    <div class="mod-title">Parent Module</div>
+    <div class="mod-desc">Parent dashboard, child performance, attendance tracking, weak subjects, and reports.</div>
+    <div class="mod-screens">
+      <span>Dashboard</span><span>Performance</span><span>Attendance</span><span>Weak Areas</span><span>Reports</span>
+    </div>
+  </a>
+
+  <a class="mod-card" href="09-admin.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#F0FDF4,#BBF7D0);">🏫</div>
+    <div class="mod-count">MODULE 09 · 5 SCREENS</div>
+    <div class="mod-title">School Admin</div>
+    <div class="mod-desc">Admin dashboard, user management, class management, analytics, and student creation.</div>
+    <div class="mod-screens">
+      <span>Dashboard</span><span>Users</span><span>Classes</span><span>Analytics</span><span>Create Student</span>
+    </div>
+  </a>
+
+  <a class="mod-card" href="10-superadmin.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#FFF1F2,#FECDD3);">⚡</div>
+    <div class="mod-count">MODULE 10 · 5 SCREENS</div>
+    <div class="mod-title">Super Admin</div>
+    <div class="mod-desc">Platform dashboard, schools management, revenue analytics, AI usage, and system monitoring.</div>
+    <div class="mod-screens">
+      <span>Platform</span><span>Schools</span><span>Revenue</span><span>AI Analytics</span><span>Monitoring</span>
+    </div>
+  </a>
+
+  <a class="mod-card" href="11-content.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#ECFDF5,#A7F3D0);">📝</div>
+    <div class="mod-count">MODULE 11 · 4 SCREENS</div>
+    <div class="mod-title">Content Management</div>
+    <div class="mod-desc">Content library, quiz builder, lesson upload with media, and subject manager.</div>
+    <div class="mod-screens">
+      <span>Content Library</span><span>Quiz Builder</span><span>Lesson Upload</span><span>Subject Manager</span>
+    </div>
+  </a>
+
+  <a class="mod-card" href="12-settings.html">
+    <div class="mod-icon" style="background:linear-gradient(135deg,#F8FAFC,#E2E8F0);">⚙️</div>
+    <div class="mod-count">MODULE 12 · 4 SCREENS</div>
+    <div class="mod-title">Settings &amp; More</div>
+    <div class="mod-desc">App settings, support center, 404 error page, and maintenance screen.</div>
+    <div class="mod-screens">
+      <span>Settings</span><span>Support</span><span>404 Error</span><span>Maintenance</span>
+    </div>
+  </a>
+
+</div>
+
+</body>
+</html>

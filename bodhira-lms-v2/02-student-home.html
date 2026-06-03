@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bodhira LMS — 02 · Student Home</title>
+<link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+
+<div class="page-header">
+  <div class="logo">
+    <div class="logo-mark">🏠</div>
+    <div>
+      <h1>02 · Student Home</h1>
+      <p>5 screens — dashboard, subjects &amp; continue learning</p>
+    </div>
+  </div>
+  <a class="back-link" href="index.html">← All modules</a>
+</div>
+
+<div class="module-nav">
+  <a href="index.html">Home</a>
+  <a href="01-auth.html">01 Auth</a>
+  <a href="02-student-home.html" class="active">02 Student Home</a>
+  <a href="03-student-learning.html">03 Learning</a>
+  <a href="04-student-ai.html">04 AI Features</a>
+  <a href="05-student-quiz.html">05 Quiz</a>
+  <a href="06-student-profile.html">06 Profile</a>
+  <a href="07-teacher.html">07 Teacher</a>
+  <a href="08-parent.html">08 Parent</a>
+  <a href="09-admin.html">09 Admin</a>
+  <a href="10-superadmin.html">10 Super Admin</a>
+  <a href="11-content.html">11 Content</a>
+  <a href="12-settings.html">12 Settings</a>
+</div>
+
+<div class="screens-grid">
+
+  <!-- 2.1 STUDENT DASHBOARD -->
+  <div class="screen-wrap">
+    <div class="screen-label">2.1 Student Dashboard</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+
+        <!-- Top Bar -->
+        <div style="padding:8px 16px 0;display:flex;align-items:center;justify-content:space-between;">
+          <div class="location-pill">
+            <div class="loc-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
+            <div>
+              <div class="loc-label">YOUR SCHOOL</div>
+              <div class="loc-value">Delhi Public School <svg viewBox="0 0 24 24" width="9" height="9"><polyline points="6 9 12 15 18 9"/></svg></div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div class="notif-btn">
+              <svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              <div class="notif-dot"></div>
+            </div>
+            <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#C49560,#A87840);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;color:#2A0E13;">A</div>
+          </div>
+        </div>
+
+        <div class="screen-body" style="padding-top:12px;">
+          <!-- Greeting -->
+          <div style="margin-bottom:14px;">
+            <div style="font-size:11px;font-weight:600;color:var(--text-3);letter-spacing:.5px;">GOOD MORNING</div>
+            <div style="font-size:22px;font-weight:800;letter-spacing:-0.02em;">Arjun Sharma 👋</div>
+          </div>
+
+          <!-- AI Suggest Banner -->
+          <div class="ai-suggest mb-12">
+            <div style="display:flex;align-items:flex-start;gap:10px;">
+              <div style="font-size:20px;">🤖</div>
+              <div style="flex:1;">
+                <div style="font-size:12px;font-weight:700;color:var(--primary);margin-bottom:2px;">AI Recommendation</div>
+                <div class="txt-sm" style="color:var(--text);line-height:1.4;">You're weak in <b>Organic Chemistry</b> — 2 new practice sets ready for you.</div>
+              </div>
+            </div>
+            <div style="margin-top:8px;display:flex;gap:6px;">
+              <span class="chip chip-primary">Start Practice</span>
+              <span class="chip chip-gray">Dismiss</span>
+            </div>
+          </div>
+
+          <!-- Stats Strip -->
+          <div class="stat-strip mb-12">
+            <div class="stat-cell">
+              <div style="font-size:18px;">🔥</div>
+              <div class="stat-value text-warning">14</div>
+              <div class="stat-label">DAY STREAK</div>
+            </div>
+            <div class="stat-cell">
+              <div style="font-size:18px;">📚</div>
+              <div class="stat-value text-primary">7</div>
+              <div class="stat-label">SUBJECTS</div>
+            </div>
+            <div class="stat-cell">
+              <div style="font-size:18px;">⭐</div>
+              <div class="stat-value" style="color:var(--accent);">2480</div>
+              <div class="stat-label">XP POINTS</div>
+            </div>
+          </div>
+
+          <!-- Continue Learning -->
+          <div class="row-between mb-8">
+            <div class="txt-lg bold">Continue Learning</div>
+            <div class="txt-sm text-primary semi">See all</div>
+          </div>
+
+          <!-- Course card 1 -->
+          <div class="card mb-8" style="padding:10px;">
+            <div style="display:flex;gap:10px;align-items:center;">
+              <div style="width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#FEF3C7,#FDE68A);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;">⚗️</div>
+              <div style="flex:1;min-width:0;">
+                <div style="font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Organic Chemistry — Ch 5</div>
+                <div class="txt-sm text-2">Reactions &amp; Mechanisms · 34 min left</div>
+                <div class="progress-wrap mt-6" style="height:4px;">
+                  <div class="progress-fill warning" style="width:62%;"></div>
+                </div>
+              </div>
+              <div style="font-size:11px;font-weight:700;color:var(--warning);flex-shrink:0;">62%</div>
+            </div>
+          </div>
+
+          <!-- Course card 2 -->
+          <div class="card mb-12" style="padding:10px;">
+            <div style="display:flex;gap:10px;align-items:center;">
+              <div style="width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#FDF4E8,#F0E0C8);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;">📐</div>
+              <div style="flex:1;min-width:0;">
+                <div style="font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Mathematics — Calculus</div>
+                <div class="txt-sm text-2">Limits &amp; Derivatives · 52 min left</div>
+                <div class="progress-wrap mt-6" style="height:4px;">
+                  <div class="progress-fill" style="width:38%;"></div>
+                </div>
+              </div>
+              <div style="font-size:11px;font-weight:700;color:var(--primary);flex-shrink:0;">38%</div>
+            </div>
+          </div>
+
+          <!-- Subject quick access -->
+          <div class="row-between mb-8">
+            <div class="txt-lg bold">Subjects</div>
+            <div class="txt-sm text-primary semi">View all</div>
+          </div>
+          <div class="grid-4" style="margin-bottom:4px;">
+            <div class="cat-tile"><div class="icon-box bg-warning-light" style="border-radius:12px;">⚗️</div><div class="txt-xs semi">Chemistry</div></div>
+            <div class="cat-tile"><div class="icon-box bg-primary-light" style="border-radius:12px;">📐</div><div class="txt-xs semi">Maths</div></div>
+            <div class="cat-tile"><div class="icon-box" style="background:linear-gradient(135deg,#ECFDF5,#A7F3D0);border-radius:12px;">🔬</div><div class="txt-xs semi">Physics</div></div>
+            <div class="cat-tile"><div class="icon-box" style="background:linear-gradient(135deg,#FDF4FF,#F5D0FE);border-radius:12px;">🧬</div><div class="txt-xs semi">Biology</div></div>
+          </div>
+        </div>
+
+        <!-- Tab Bar -->
+        <div class="tab-bar">
+          <div class="tab-item active">
+            <div class="ti"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            Home
+          </div>
+          <div class="tab-item">
+            <div class="ti"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+            Courses
+          </div>
+          <div class="tab-item">
+            <div class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div>
+            AI Tutor
+          </div>
+          <div class="tab-item">
+            <div class="ti"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>
+            Progress
+          </div>
+          <div class="tab-item">
+            <div class="ti"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+            Profile
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2.2 CONTINUE LEARNING -->
+  <div class="screen-wrap">
+    <div class="screen-label">2.2 Continue Learning</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span class="txt-lg bold">In Progress</span>
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+        </div>
+        <div class="screen-body">
+          <div class="tabs mb-12">
+            <div class="tab active">All (5)</div>
+            <div class="tab">Started</div>
+            <div class="tab">Paused</div>
+          </div>
+
+          <!-- Course items -->
+          <div style="display:flex;flex-direction:column;gap:10px;">
+
+            <div style="background:#fff;border-radius:16px;border:1px solid var(--border-2);overflow:hidden;">
+              <div style="height:72px;background:linear-gradient(135deg,#FEF3C7,#FDE68A);display:flex;align-items:center;justify-content:center;font-size:32px;">⚗️</div>
+              <div style="padding:12px;">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px;">
+                  <div style="font-size:13px;font-weight:700;">Organic Chemistry</div>
+                  <span class="chip chip-warning">Ch 5 of 12</span>
+                </div>
+                <div class="txt-sm text-2 mb-8">Reactions &amp; Mechanisms · 34 min left</div>
+                <div class="progress-wrap mb-8" style="height:5px;">
+                  <div class="progress-fill warning" style="width:62%;"></div>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <div class="txt-sm text-2">62% complete</div>
+                  <button class="btn btn-primary btn-sm">Resume →</button>
+                </div>
+              </div>
+            </div>
+
+            <div style="background:#fff;border-radius:16px;border:1px solid var(--border-2);overflow:hidden;">
+              <div style="height:72px;background:linear-gradient(135deg,#FDF4E8,#F0E0C8);display:flex;align-items:center;justify-content:center;font-size:32px;">📐</div>
+              <div style="padding:12px;">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px;">
+                  <div style="font-size:13px;font-weight:700;">Mathematics</div>
+                  <span class="chip chip-primary">Ch 3 of 15</span>
+                </div>
+                <div class="txt-sm text-2 mb-8">Limits &amp; Derivatives · 52 min left</div>
+                <div class="progress-wrap mb-8" style="height:5px;">
+                  <div class="progress-fill" style="width:38%;"></div>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <div class="txt-sm text-2">38% complete</div>
+                  <button class="btn btn-primary btn-sm">Resume →</button>
+                </div>
+              </div>
+            </div>
+
+            <div style="background:#fff;border-radius:16px;border:1px solid var(--border-2);overflow:hidden;">
+              <div style="height:72px;background:linear-gradient(135deg,#ECFDF5,#A7F3D0);display:flex;align-items:center;justify-content:center;font-size:32px;">🔬</div>
+              <div style="padding:12px;">
+                <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px;">
+                  <div style="font-size:13px;font-weight:700;">Physics</div>
+                  <span class="chip chip-success">Ch 7 of 14</span>
+                </div>
+                <div class="txt-sm text-2 mb-8">Electrostatics · 1h 12 min left</div>
+                <div class="progress-wrap mb-8" style="height:5px;">
+                  <div class="progress-fill success" style="width:78%;"></div>
+                </div>
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <div class="txt-sm text-2">78% complete</div>
+                  <button class="btn btn-success btn-sm">Resume →</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        <div class="tab-bar">
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>Home</div>
+          <div class="tab-item active"><div class="ti"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>Courses</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div>AI Tutor</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>Progress</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>Profile</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2.3 SUBJECT LISTING -->
+  <div class="screen-wrap">
+    <div class="screen-label">2.3 Subject Listing</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <span class="txt-lg bold">My Subjects</span>
+          <div style="display:flex;gap:6px;">
+            <div class="icon-btn"><svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="14" y2="12"/><line x1="4" y1="18" x2="10" y2="18"/></svg></div>
+            <div class="icon-btn"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+          </div>
+        </div>
+
+        <!-- Search bar — own flex row, outside screen-body so it doesn't scroll away -->
+        <div style="padding:0 16px 10px;flex-shrink:0;">
+          <div class="search-bar">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" placeholder="Search subjects, topics…"/>
+          </div>
+        </div>
+
+        <!-- Filter strip — own scrollable row at screen level (not inside screen-body).
+             Outer div owns overflow-x:auto so it scrolls within the phone width.
+             Inner .filter-strip row gets chip styles via CSS but overrides the
+             negative-margin & overflow-x that caused the original clipping bug. -->
+        <div style="overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;flex-shrink:0;border-bottom:1px solid var(--border-2);">
+          <div class="filter-strip" style="margin:0;overflow-x:visible;padding:4px 16px 10px;width:max-content;">
+            <div class="filter-chip active">All Subjects</div>
+            <div class="filter-chip">Science</div>
+            <div class="filter-chip">Mathematics</div>
+            <div class="filter-chip">Languages</div>
+            <div class="filter-chip">Social Studies</div>
+          </div>
+        </div>
+
+        <div class="screen-body" style="padding-top:12px;">
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <div class="list-item" style="border-radius:14px;padding:12px;">
+              <div style="width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#FEF3C7,#FDE68A);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;">⚗️</div>
+              <div style="flex:1;">
+                <div style="display:flex;justify-content:space-between;">
+                  <div style="font-size:13px;font-weight:700;">Chemistry</div>
+                  <span class="chip chip-warning" style="font-size:9px;">62%</span>
+                </div>
+                <div class="txt-sm text-2">12 chapters · 48 lessons</div>
+                <div class="progress-wrap mt-4" style="height:3px;"><div class="progress-fill warning" style="width:62%;"></div></div>
+              </div>
+            </div>
+            <div class="list-item" style="border-radius:14px;padding:12px;">
+              <div style="width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#FDF4E8,#F0E0C8);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;">📐</div>
+              <div style="flex:1;">
+                <div style="display:flex;justify-content:space-between;">
+                  <div style="font-size:13px;font-weight:700;">Mathematics</div>
+                  <span class="chip chip-primary" style="font-size:9px;">38%</span>
+                </div>
+                <div class="txt-sm text-2">15 chapters · 72 lessons</div>
+                <div class="progress-wrap mt-4" style="height:3px;"><div class="progress-fill" style="width:38%;"></div></div>
+              </div>
+            </div>
+            <div class="list-item" style="border-radius:14px;padding:12px;">
+              <div style="width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#ECFDF5,#A7F3D0);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;">🔬</div>
+              <div style="flex:1;">
+                <div style="display:flex;justify-content:space-between;">
+                  <div style="font-size:13px;font-weight:700;">Physics</div>
+                  <span class="chip chip-success" style="font-size:9px;">78%</span>
+                </div>
+                <div class="txt-sm text-2">14 chapters · 56 lessons</div>
+                <div class="progress-wrap mt-4" style="height:3px;"><div class="progress-fill success" style="width:78%;"></div></div>
+              </div>
+            </div>
+            <div class="list-item" style="border-radius:14px;padding:12px;">
+              <div style="width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#FDF4FF,#F5D0FE);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;">🧬</div>
+              <div style="flex:1;">
+                <div style="display:flex;justify-content:space-between;">
+                  <div style="font-size:13px;font-weight:700;">Biology</div>
+                  <span class="chip chip-accent" style="font-size:9px;">45%</span>
+                </div>
+                <div class="txt-sm text-2">10 chapters · 40 lessons</div>
+                <div class="progress-wrap mt-4" style="height:3px;"><div class="progress-fill" style="width:45%;background:var(--accent);"></div></div>
+              </div>
+            </div>
+            <div class="list-item" style="border-radius:14px;padding:12px;">
+              <div style="width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#ECFEFF,#CFFAFE);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;">📖</div>
+              <div style="flex:1;">
+                <div style="display:flex;justify-content:space-between;">
+                  <div style="font-size:13px;font-weight:700;">English</div>
+                  <span class="chip chip-cyan" style="font-size:9px;">91%</span>
+                </div>
+                <div class="txt-sm text-2">8 chapters · 32 lessons</div>
+                <div class="progress-wrap mt-4" style="height:3px;"><div class="progress-fill cyan" style="width:91%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-bar">
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>Home</div>
+          <div class="tab-item active"><div class="ti"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>Courses</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div>AI Tutor</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>Progress</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>Profile</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2.4 CHAPTER LISTING -->
+  <div class="screen-wrap">
+    <div class="screen-label">2.4 Chapter Listing</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span class="txt-lg bold">Chemistry</span>
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg></div>
+        </div>
+        <div class="screen-body">
+          <!-- Subject header card -->
+          <div style="background:linear-gradient(135deg,#FEF3C7,#FDE68A);border-radius:14px;padding:14px;margin-bottom:14px;display:flex;align-items:center;gap:12px;">
+            <div style="font-size:36px;">⚗️</div>
+            <div>
+              <div style="font-size:15px;font-weight:800;">Organic Chemistry</div>
+              <div class="txt-sm" style="margin-top:2px;">12 chapters · 48 lessons · 3h 20m</div>
+              <div style="display:flex;align-items:center;gap:8px;margin-top:6px;">
+                <div class="progress-wrap" style="height:4px;flex:1;background:rgba(0,0,0,.12);">
+                  <div style="width:62%;height:100%;border-radius:999px;background:var(--warning);"></div>
+                </div>
+                <div class="txt-xs bold" style="color:var(--warning);">62%</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chapters list -->
+          <div style="display:flex;flex-direction:column;gap:6px;">
+
+            <div style="background:#fff;border-radius:12px;border:1px solid var(--border-2);padding:12px;display:flex;align-items:center;gap:10px;">
+              <div style="width:32px;height:32px;border-radius:50%;background:var(--success);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div style="flex:1;"><div class="txt-md semi">Ch 1 · Basic Concepts</div><div class="txt-sm text-2">4 lessons · Completed</div></div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" stroke-width="2" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </div>
+
+            <div style="background:#fff;border-radius:12px;border:1px solid var(--border-2);padding:12px;display:flex;align-items:center;gap:10px;">
+              <div style="width:32px;height:32px;border-radius:50%;background:var(--success);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div style="flex:1;"><div class="txt-md semi">Ch 2 · Hydrocarbons</div><div class="txt-sm text-2">5 lessons · Completed</div></div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" stroke-width="2" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
+            </div>
+
+            <!-- CURRENT CHAPTER -->
+            <div style="background:var(--primary-light);border-radius:12px;border:2px solid var(--primary);padding:12px;display:flex;align-items:center;gap:10px;">
+              <div style="width:32px;height:32px;border-radius:50%;background:var(--primary);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="#fff"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              </div>
+              <div style="flex:1;"><div style="font-size:12px;font-weight:700;color:var(--primary);">Ch 5 · Reactions &amp; Mech.</div><div class="txt-sm text-primary" style="opacity:.75;">4/6 lessons · In Progress</div></div>
+              <span class="chip chip-primary" style="font-size:9px;">RESUME</span>
+            </div>
+
+            <div style="background:#fff;border-radius:12px;border:1px solid var(--border-2);padding:12px;display:flex;align-items:center;gap:10px;opacity:.6;">
+              <div style="width:32px;height:32px;border-radius:50%;background:var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <span style="font-size:12px;font-weight:700;color:var(--text-3);">6</span>
+              </div>
+              <div style="flex:1;"><div class="txt-md semi">Ch 6 · Functional Groups</div><div class="txt-sm text-2">5 lessons · Locked</div></div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+
+            <div style="background:#fff;border-radius:12px;border:1px solid var(--border-2);padding:12px;display:flex;align-items:center;gap:10px;opacity:.6;">
+              <div style="width:32px;height:32px;border-radius:50%;background:var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <span style="font-size:12px;font-weight:700;color:var(--text-3);">7</span>
+              </div>
+              <div style="flex:1;"><div class="txt-md semi">Ch 7 · Aromatic Compounds</div><div class="txt-sm text-2">6 lessons · Locked</div></div>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2.5 RECENTLY VIEWED -->
+  <div class="screen-wrap">
+    <div class="screen-label">2.5 Recently Viewed</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span class="txt-lg bold">Recently Viewed</span>
+          <div class="txt-sm text-danger semi" style="cursor:pointer;">Clear</div>
+        </div>
+        <div class="screen-body">
+          <!-- Today -->
+          <div class="txt-xs bold text-3 mb-8" style="letter-spacing:.5px;">TODAY</div>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:16px;">
+            <div class="list-item">
+              <div style="width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#FEF3C7,#FDE68A);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;">⚗️</div>
+              <div style="flex:1;">
+                <div class="txt-md semi">Reactions &amp; Mechanisms</div>
+                <div class="txt-sm text-2">Chemistry · Ch 5 · 12 min ago</div>
+              </div>
+              <div style="display:flex;flex-direction:column;align-items:center;gap:2px;flex-shrink:0;">
+                <div style="font-size:18px;">🎥</div>
+                <div class="txt-xs text-3">Video</div>
+              </div>
+            </div>
+            <div class="list-item">
+              <div style="width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#FDF4E8,#F0E0C8);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;">📐</div>
+              <div style="flex:1;">
+                <div class="txt-md semi">Limits — Introduction</div>
+                <div class="txt-sm text-2">Maths · Ch 3 · 1h ago</div>
+              </div>
+              <div style="display:flex;flex-direction:column;align-items:center;gap:2px;flex-shrink:0;">
+                <div style="font-size:18px;">📄</div>
+                <div class="txt-xs text-3">Notes</div>
+              </div>
+            </div>
+            <div class="list-item">
+              <div style="width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#ECFDF5,#A7F3D0);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;">🔬</div>
+              <div style="flex:1;">
+                <div class="txt-md semi">Coulomb's Law</div>
+                <div class="txt-sm text-2">Physics · Ch 7 · 3h ago</div>
+              </div>
+              <div style="display:flex;flex-direction:column;align-items:center;gap:2px;flex-shrink:0;">
+                <div style="font-size:18px;">✏️</div>
+                <div class="txt-xs text-3">Quiz</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="txt-xs bold text-3 mb-8" style="letter-spacing:.5px;">YESTERDAY</div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <div class="list-item">
+              <div style="width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#FDF4FF,#F5D0FE);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;">🧬</div>
+              <div style="flex:1;">
+                <div class="txt-md semi">Cell Division — Mitosis</div>
+                <div class="txt-sm text-2">Biology · Ch 4 · Yesterday</div>
+              </div>
+              <div style="display:flex;flex-direction:column;align-items:center;gap:2px;flex-shrink:0;">
+                <div style="font-size:18px;">🎥</div>
+                <div class="txt-xs text-3">Video</div>
+              </div>
+            </div>
+            <div class="list-item">
+              <div style="width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#ECFEFF,#CFFAFE);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;">📖</div>
+              <div style="flex:1;">
+                <div class="txt-md semi">Prose — The Lost Child</div>
+                <div class="txt-sm text-2">English · Ch 2 · Yesterday</div>
+              </div>
+              <div style="display:flex;flex-direction:column;align-items:center;gap:2px;flex-shrink:0;">
+                <div style="font-size:18px;">📄</div>
+                <div class="txt-xs text-3">Notes</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-bar">
+          <div class="tab-item active"><div class="ti"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>Home</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>Courses</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div>AI Tutor</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>Progress</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>Profile</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="assets/download.js"></script>
+</body>
+</html>

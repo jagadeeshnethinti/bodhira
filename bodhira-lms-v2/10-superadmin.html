@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bodhira LMS — 10 · Super Admin</title>
+<link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+
+<div class="page-header">
+  <div class="logo">
+    <div class="logo-mark">⚡</div>
+    <div>
+      <h1>10 · Super Admin</h1>
+      <p>5 screens — platform dashboard, schools, revenue, AI analytics &amp; monitoring</p>
+    </div>
+  </div>
+  <a class="back-link" href="index.html">← All modules</a>
+</div>
+
+<div class="module-nav">
+  <a href="index.html">Home</a>
+  <a href="01-auth.html">01 Auth</a>
+  <a href="02-student-home.html">02 Student Home</a>
+  <a href="03-student-learning.html">03 Learning</a>
+  <a href="04-student-ai.html">04 AI Features</a>
+  <a href="05-student-quiz.html">05 Quiz</a>
+  <a href="06-student-profile.html">06 Profile</a>
+  <a href="07-teacher.html">07 Teacher</a>
+  <a href="08-parent.html">08 Parent</a>
+  <a href="09-admin.html">09 Admin</a>
+  <a href="10-superadmin.html" class="active">10 Super Admin</a>
+  <a href="11-content.html">11 Content</a>
+  <a href="12-settings.html">12 Settings</a>
+</div>
+
+<div class="screens-grid">
+
+  <!-- 10.1 SUPER ADMIN DASHBOARD -->
+  <div class="screen-wrap">
+    <div class="screen-label">10.1 Super Admin Dashboard</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar dark" style="background:transparent;"><span class="time" style="color:#fff;">9:41</span><span class="icons" style="color:#fff;"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <!-- Dark indigo header (35%) -->
+        <div style="background:linear-gradient(135deg,#2A0E13,#2A0E13);padding:14px 16px 18px;color:#fff;">
+          <div style="font-size:11px;font-weight:700;opacity:.65;letter-spacing:2px;margin-bottom:6px;">PLATFORM OVERVIEW</div>
+          <div class="grid-2" style="gap:8px;">
+            <div style="background:rgba(255,255,255,.1);border-radius:10px;padding:10px;border:1px solid rgba(255,255,255,.15);">
+              <div style="font-size:18px;font-weight:900;">2,847</div>
+              <div style="font-size:9px;opacity:.7;font-weight:600;letter-spacing:.5px;">SCHOOLS</div>
+            </div>
+            <div style="background:rgba(255,255,255,.1);border-radius:10px;padding:10px;border:1px solid rgba(255,255,255,.15);">
+              <div style="font-size:18px;font-weight:900;">1.2M</div>
+              <div style="font-size:9px;opacity:.7;font-weight:600;letter-spacing:.5px;">STUDENTS</div>
+            </div>
+            <div style="background:rgba(16,185,129,.2);border-radius:10px;padding:10px;border:1px solid rgba(16,185,129,.3);">
+              <div style="font-size:18px;font-weight:900;">₹4.8Cr</div>
+              <div style="font-size:9px;opacity:.8;font-weight:600;letter-spacing:.5px;color:#34D399;">REVENUE</div>
+            </div>
+            <div style="background:rgba(6,182,212,.2);border-radius:10px;padding:10px;border:1px solid rgba(6,182,212,.3);">
+              <div style="font-size:18px;font-weight:900;">890K</div>
+              <div style="font-size:9px;opacity:.8;font-weight:600;letter-spacing:.5px;color:#22D3EE;">AI QUERIES</div>
+            </div>
+          </div>
+        </div>
+        <!-- White content area -->
+        <div class="screen-body" style="padding-top:12px;">
+          <!-- Revenue chart -->
+          <div class="txt-md bold mb-8">Revenue This Month</div>
+          <div class="card mb-12" style="padding:10px;">
+            <div style="display:flex;gap:4px;align-items:flex-end;height:50px;margin-bottom:4px;">
+              <div style="flex:1;background:var(--primary);border-radius:3px 3px 0 0;height:60%;opacity:.5;"></div>
+              <div style="flex:1;background:var(--primary);border-radius:3px 3px 0 0;height:70%;opacity:.6;"></div>
+              <div style="flex:1;background:var(--primary);border-radius:3px 3px 0 0;height:75%;opacity:.7;"></div>
+              <div style="flex:1;background:var(--primary);border-radius:3px 3px 0 0;height:85%;opacity:.8;"></div>
+              <div style="flex:1;background:var(--success);border-radius:3px 3px 0 0;height:100%;"></div>
+            </div>
+            <div style="display:flex;justify-content:space-between;">
+              <div class="txt-xs text-3">Jan</div>
+              <div class="txt-xs text-3">Feb</div>
+              <div class="txt-xs text-3">Mar</div>
+              <div class="txt-xs text-3">Apr</div>
+              <div class="txt-xs bold text-success">May ▲</div>
+            </div>
+          </div>
+
+          <!-- Top Schools -->
+          <div class="txt-md bold mb-8">Top Schools</div>
+          <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:12px;">
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#F8FAFC;border-radius:8px;">
+              <div style="font-size:14px;font-weight:800;color:var(--warning);width:18px;">#1</div>
+              <div style="flex:1;"><div class="txt-sm bold">DPS South Delhi</div><div class="txt-xs text-3">1,240 students</div></div>
+              <span class="chip chip-success" style="font-size:9px;">₹48L</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#F8FAFC;border-radius:8px;">
+              <div style="font-size:14px;font-weight:800;color:var(--text-3);width:18px;">#2</div>
+              <div style="flex:1;"><div class="txt-sm bold">KV No.1 Mumbai</div><div class="txt-xs text-3">980 students</div></div>
+              <span class="chip chip-primary" style="font-size:9px;">₹38L</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#F8FAFC;border-radius:8px;">
+              <div style="font-size:14px;font-weight:800;color:var(--text-3);width:18px;">#3</div>
+              <div style="flex:1;"><div class="txt-sm bold">Ryan International, Pune</div><div class="txt-xs text-3">1,120 students</div></div>
+              <span class="chip chip-accent" style="font-size:9px;">₹35L</span>
+            </div>
+          </div>
+
+          <!-- System Status -->
+          <div class="txt-md bold mb-8">System Status</div>
+          <div style="display:flex;flex-direction:column;gap:4px;">
+            <div style="display:flex;align-items:center;gap:8px;padding:6px;background:#F0FDF4;border-radius:6px;">
+              <div style="width:8px;height:8px;border-radius:50%;background:var(--success);"></div>
+              <div class="txt-sm flex-1">All Systems Operational</div>
+              <div style="font-size:11px;font-weight:800;color:var(--success);">Active: 12,847</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10.2 SCHOOLS MANAGEMENT -->
+  <div class="screen-wrap">
+    <div class="screen-label">10.2 Schools Management</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span class="txt-lg bold">Schools</span>
+          <div class="icon-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        </div>
+        <div class="screen-body">
+          <div class="search-bar mb-8">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" placeholder="Search schools..."/>
+          </div>
+          <div class="filter-strip mb-12">
+            <div class="filter-chip active">All States</div>
+            <div class="filter-chip">Maharashtra</div>
+            <div class="filter-chip">Delhi</div>
+            <div class="filter-chip">Karnataka</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <div class="card" style="padding:12px;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px;">
+                <div style="font-size:13px;font-weight:800;">DPS South Delhi</div>
+                <span class="chip chip-success" style="font-size:9px;">Active</span>
+              </div>
+              <div class="txt-xs text-3 mb-6">Delhi · 1,240 students</div>
+              <div style="display:flex;gap:6px;align-items:center;">
+                <span class="chip chip-primary" style="font-size:9px;">Enterprise</span>
+                <div class="txt-xs text-3">Joined Jan 2024</div>
+              </div>
+            </div>
+            <div class="card" style="padding:12px;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px;">
+                <div style="font-size:13px;font-weight:800;">Ryan International, Pune</div>
+                <span class="chip chip-success" style="font-size:9px;">Active</span>
+              </div>
+              <div class="txt-xs text-3 mb-6">Maharashtra · 1,120 students</div>
+              <div style="display:flex;gap:6px;align-items:center;">
+                <span class="chip chip-primary" style="font-size:9px;">Enterprise</span>
+                <div class="txt-xs text-3">Joined Mar 2024</div>
+              </div>
+            </div>
+            <div class="card" style="padding:12px;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px;">
+                <div style="font-size:13px;font-weight:800;">Kendriya Vidyalaya #4</div>
+                <span class="chip chip-success" style="font-size:9px;">Active</span>
+              </div>
+              <div class="txt-xs text-3 mb-6">Bangalore · 780 students</div>
+              <div style="display:flex;gap:6px;align-items:center;">
+                <span class="chip chip-accent" style="font-size:9px;">Pro</span>
+                <div class="txt-xs text-3">Joined Jun 2024</div>
+              </div>
+            </div>
+            <div class="card" style="padding:12px;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:4px;">
+                <div style="font-size:13px;font-weight:800;">Navodaya Vidyalaya, Nagpur</div>
+                <span class="chip chip-warning" style="font-size:9px;">Trial</span>
+              </div>
+              <div class="txt-xs text-3 mb-6">Maharashtra · 420 students</div>
+              <div style="display:flex;gap:6px;align-items:center;">
+                <span class="chip chip-gray" style="font-size:9px;">Basic</span>
+                <div class="txt-xs text-3">Joined May 2026</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10.3 REVENUE DASHBOARD -->
+  <div class="screen-wrap">
+    <div class="screen-label">10.3 Revenue Dashboard</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar dark" style="background:transparent;"><span class="time" style="color:#fff;">9:41</span><span class="icons" style="color:#fff;"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div style="background:linear-gradient(135deg,#2A0E13,#C49560);padding:14px 16px 18px;color:#fff;">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+            <div>
+              <div style="font-size:11px;opacity:.65;font-weight:600;letter-spacing:1px;margin-bottom:4px;">TOTAL REVENUE — MAY 2026</div>
+              <div style="font-size:32px;font-weight:900;letter-spacing:-0.02em;">₹4.8 Crore</div>
+              <div style="display:inline-flex;align-items:center;gap:4px;background:rgba(16,185,129,.3);border-radius:999px;padding:2px 8px;margin-top:6px;">
+                <span style="font-size:11px;font-weight:700;color:#34D399;">▲ +23% vs last month</span>
+              </div>
+            </div>
+            <div class="icon-btn" style="color:rgba(255,255,255,.7);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div>
+          </div>
+        </div>
+        <div class="screen-body">
+          <!-- Monthly bar chart -->
+          <div class="txt-md bold mb-8">Monthly Trend</div>
+          <div class="card mb-12" style="padding:12px;">
+            <div style="display:flex;gap:4px;align-items:flex-end;height:60px;margin-bottom:6px;">
+              <div style="flex:1;background:#C7D2FE;border-radius:3px 3px 0 0;height:50%;"></div>
+              <div style="flex:1;background:#A5B4FC;border-radius:3px 3px 0 0;height:60%;"></div>
+              <div style="flex:1;background:#818CF8;border-radius:3px 3px 0 0;height:65%;"></div>
+              <div style="flex:1;background:var(--primary);border-radius:3px 3px 0 0;height:78%;"></div>
+              <div style="flex:1;background:var(--success);border-radius:3px 3px 0 0;height:100%;"></div>
+            </div>
+            <div style="display:flex;gap:4px;">
+              <div style="flex:1;text-align:center;font-size:8px;color:var(--text-3);">Jan</div>
+              <div style="flex:1;text-align:center;font-size:8px;color:var(--text-3);">Feb</div>
+              <div style="flex:1;text-align:center;font-size:8px;color:var(--text-3);">Mar</div>
+              <div style="flex:1;text-align:center;font-size:8px;color:var(--text-3);">Apr</div>
+              <div style="flex:1;text-align:center;font-size:8px;font-weight:700;color:var(--success);">May</div>
+            </div>
+          </div>
+
+          <!-- Subscription breakdown -->
+          <div class="txt-md bold mb-8">Subscription Breakdown</div>
+          <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:14px;">
+            <div style="display:flex;align-items:center;gap:8px;padding:10px;background:#FDF4E8;border-radius:10px;">
+              <span class="chip chip-primary" style="font-size:9px;">Enterprise</span>
+              <div class="progress-wrap flex-1" style="height:6px;"><div class="progress-fill" style="width:44%;"></div></div>
+              <div class="txt-sm bold text-primary">₹2.1 Cr</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:10px;background:#FDF4FF;border-radius:10px;">
+              <span class="chip chip-accent" style="font-size:9px;">Pro</span>
+              <div class="progress-wrap flex-1" style="height:6px;"><div class="progress-fill" style="width:38%;background:var(--accent);"></div></div>
+              <div class="txt-sm bold" style="color:var(--accent);">₹1.8 Cr</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:10px;background:#F0FDF4;border-radius:10px;">
+              <span class="chip chip-success" style="font-size:9px;">Basic</span>
+              <div class="progress-wrap flex-1" style="height:6px;"><div class="progress-fill success" style="width:19%;"></div></div>
+              <div class="txt-sm bold text-success">₹0.9 Cr</div>
+            </div>
+          </div>
+
+          <!-- Top schools by revenue -->
+          <div class="txt-md bold mb-8">Top Schools by Revenue</div>
+          <div style="display:flex;flex-direction:column;gap:4px;">
+            <div style="display:flex;justify-content:space-between;padding:6px 8px;background:#F8FAFC;border-radius:7px;">
+              <div class="txt-sm">DPS South Delhi</div>
+              <div class="txt-sm bold text-success">₹48 L</div>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:6px 8px;background:#F8FAFC;border-radius:7px;">
+              <div class="txt-sm">Ryan Intl., Pune</div>
+              <div class="txt-sm bold text-success">₹38 L</div>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:6px 8px;background:#F8FAFC;border-radius:7px;">
+              <div class="txt-sm">KV No.1 Mumbai</div>
+              <div class="txt-sm bold text-primary">₹35 L</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10.4 AI USAGE ANALYTICS -->
+  <div class="screen-wrap">
+    <div class="screen-label">10.4 AI Usage Analytics</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span class="txt-lg bold">AI Analytics</span>
+          <div style="width:36px;"></div>
+        </div>
+        <div class="screen-body">
+          <!-- AI queries stat -->
+          <div style="background:linear-gradient(135deg,#FDF4E8,#F0E0C8);border-radius:14px;padding:14px;margin-bottom:14px;text-align:center;">
+            <div style="font-size:11px;font-weight:700;color:var(--primary);letter-spacing:1px;margin-bottom:4px;">TOTAL AI QUERIES — MAY 2026</div>
+            <div style="font-size:28px;font-weight:900;color:var(--primary);">890,432</div>
+            <div style="font-size:11px;color:var(--text-2);margin-top:4px;">▲ +18% vs April</div>
+          </div>
+
+          <!-- Usage by feature -->
+          <div class="txt-md bold mb-8">Usage by Feature</div>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:14px;">
+            <div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+                <div class="txt-sm bold">🔍 Doubt Solver</div>
+                <div class="txt-sm bold text-primary">45%</div>
+              </div>
+              <div class="progress-wrap" style="height:8px;"><div class="progress-fill" style="width:45%;"></div></div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+                <div class="txt-sm bold">💬 AI Chat</div>
+                <div class="txt-sm bold" style="color:var(--cyan);">30%</div>
+              </div>
+              <div class="progress-wrap" style="height:8px;"><div class="progress-fill cyan" style="width:30%;"></div></div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+                <div class="txt-sm bold">📊 Recommendations</div>
+                <div class="txt-sm bold text-accent">25%</div>
+              </div>
+              <div class="progress-wrap" style="height:8px;"><div class="progress-fill" style="width:25%;background:var(--accent);"></div></div>
+            </div>
+          </div>
+
+          <!-- Bar chart -->
+          <div class="txt-md bold mb-8">Daily AI Queries (This Week)</div>
+          <div class="card mb-12" style="padding:10px;">
+            <div style="display:flex;gap:4px;align-items:flex-end;height:50px;margin-bottom:4px;">
+              <div style="flex:1;background:var(--primary);border-radius:3px 3px 0 0;height:70%;opacity:.7;"></div>
+              <div style="flex:1;background:var(--primary);border-radius:3px 3px 0 0;height:85%;opacity:.8;"></div>
+              <div style="flex:1;background:var(--primary);border-radius:3px 3px 0 0;height:65%;opacity:.7;"></div>
+              <div style="flex:1;background:var(--primary);border-radius:3px 3px 0 0;height:90%;opacity:.9;"></div>
+              <div style="flex:1;background:var(--success);border-radius:3px 3px 0 0;height:100%;"></div>
+              <div style="flex:1;background:#E5E7EB;border-radius:3px 3px 0 0;height:40%;"></div>
+              <div style="flex:1;background:#E5E7EB;border-radius:3px 3px 0 0;height:30%;"></div>
+            </div>
+            <div style="display:flex;gap:4px;">
+              <div style="flex:1;text-align:center;font-size:8px;color:var(--text-3);">M</div>
+              <div style="flex:1;text-align:center;font-size:8px;color:var(--text-3);">T</div>
+              <div style="flex:1;text-align:center;font-size:8px;color:var(--text-3);">W</div>
+              <div style="flex:1;text-align:center;font-size:8px;color:var(--text-3);">T</div>
+              <div style="flex:1;text-align:center;font-size:8px;font-weight:700;color:var(--success);">F</div>
+              <div style="flex:1;text-align:center;font-size:8px;color:var(--text-3);">S</div>
+              <div style="flex:1;text-align:center;font-size:8px;color:var(--text-3);">S</div>
+            </div>
+          </div>
+
+          <!-- Most asked topics -->
+          <div class="txt-md bold mb-8">Most Asked Topics</div>
+          <div style="display:flex;flex-direction:column;gap:4px;">
+            <div style="display:flex;justify-content:space-between;padding:7px 10px;background:#F8FAFC;border-radius:8px;">
+              <div class="txt-sm">⚗️ Organic Chemistry</div><div class="txt-xs bold text-warning">24%</div>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:7px 10px;background:#F8FAFC;border-radius:8px;">
+              <div class="txt-sm">📐 Calculus &amp; Integration</div><div class="txt-xs bold text-primary">18%</div>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:7px 10px;background:#F8FAFC;border-radius:8px;">
+              <div class="txt-sm">🔬 Electrostatics</div><div class="txt-xs bold text-success">15%</div>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:7px 10px;background:#F8FAFC;border-radius:8px;">
+              <div class="txt-sm">🧬 Genetics &amp; DNA</div><div class="txt-xs bold text-accent">12%</div>
+            </div>
+            <div style="display:flex;justify-content:space-between;padding:7px 10px;background:#F8FAFC;border-radius:8px;">
+              <div class="txt-sm">📖 Essay Writing</div><div class="txt-xs bold text-cyan">9%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 10.5 SYSTEM MONITORING -->
+  <div class="screen-wrap">
+    <div class="screen-label">10.5 System Monitoring</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span class="txt-lg bold">System Monitor</span>
+          <div style="width:36px;"></div>
+        </div>
+        <div class="screen-body">
+          <!-- Status cards -->
+          <div class="txt-md bold mb-8">Service Status</div>
+          <div class="grid-2" style="gap:8px;margin-bottom:14px;">
+            <div style="background:#F0FDF4;border-radius:12px;padding:12px;border:1px solid #BBF7D0;">
+              <div style="display:flex;align-items:center;gap:4px;margin-bottom:4px;">
+                <div style="width:8px;height:8px;border-radius:50%;background:var(--success);"></div>
+                <div style="font-size:10px;font-weight:700;color:var(--success);">HEALTHY</div>
+              </div>
+              <div style="font-size:12px;font-weight:700;">API Gateway</div>
+              <div class="txt-xs text-3">p99: 42ms</div>
+            </div>
+            <div style="background:#F0FDF4;border-radius:12px;padding:12px;border:1px solid #BBF7D0;">
+              <div style="display:flex;align-items:center;gap:4px;margin-bottom:4px;">
+                <div style="width:8px;height:8px;border-radius:50%;background:var(--success);"></div>
+                <div style="font-size:10px;font-weight:700;color:var(--success);">HEALTHY</div>
+              </div>
+              <div style="font-size:12px;font-weight:700;">Database</div>
+              <div class="txt-xs text-3">99.98% uptime</div>
+            </div>
+            <div style="background:#FEF9C3;border-radius:12px;padding:12px;border:1px solid #FDE68A;">
+              <div style="display:flex;align-items:center;gap:4px;margin-bottom:4px;">
+                <div style="width:8px;height:8px;border-radius:50%;background:var(--warning);"></div>
+                <div style="font-size:10px;font-weight:700;color:var(--warning);">HIGH LOAD</div>
+              </div>
+              <div style="font-size:12px;font-weight:700;">AI Engine</div>
+              <div class="txt-xs text-3">Queue: 1,247</div>
+            </div>
+            <div style="background:#F0FDF4;border-radius:12px;padding:12px;border:1px solid #BBF7D0;">
+              <div style="display:flex;align-items:center;gap:4px;margin-bottom:4px;">
+                <div style="width:8px;height:8px;border-radius:50%;background:var(--success);"></div>
+                <div style="font-size:10px;font-weight:700;color:var(--success);">HEALTHY</div>
+              </div>
+              <div style="font-size:12px;font-weight:700;">CDN</div>
+              <div class="txt-xs text-3">Hit rate: 98%</div>
+            </div>
+          </div>
+
+          <!-- Real-time metrics -->
+          <div class="txt-md bold mb-8">Real-time Metrics</div>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:14px;">
+            <div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+                <div class="txt-sm bold">CPU Usage</div>
+                <div class="txt-sm bold text-success">34%</div>
+              </div>
+              <div class="progress-wrap" style="height:7px;"><div class="progress-fill success" style="width:34%;"></div></div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+                <div class="txt-sm bold">Memory Usage</div>
+                <div class="txt-sm bold text-warning">67%</div>
+              </div>
+              <div class="progress-wrap" style="height:7px;"><div class="progress-fill warning" style="width:67%;"></div></div>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+                <div class="txt-sm bold">Requests/sec</div>
+                <div class="txt-sm bold text-primary">2,847</div>
+              </div>
+              <div class="progress-wrap" style="height:7px;"><div class="progress-fill" style="width:75%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Recent alerts -->
+          <div class="txt-md bold mb-8">Recent Alerts</div>
+          <div style="display:flex;flex-direction:column;gap:6px;">
+            <div style="display:flex;gap:8px;padding:8px;background:#FEF9C3;border-radius:8px;border:1px solid #FDE68A;">
+              <div style="font-size:14px;">⚠️</div>
+              <div>
+                <div class="txt-sm bold" style="color:#92400E;">AI Engine High Load</div>
+                <div class="txt-xs text-3">Queue exceeded 1000 — scaling in progress</div>
+                <div class="txt-xs text-3">2 min ago</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:8px;padding:8px;background:#F0FDF4;border-radius:8px;border:1px solid #BBF7D0;">
+              <div style="font-size:14px;">✅</div>
+              <div>
+                <div class="txt-sm bold text-success">Database backup completed</div>
+                <div class="txt-xs text-3">Scheduled backup successful · 2.4 GB</div>
+                <div class="txt-xs text-3">1h ago</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="assets/download.js"></script>
+</body>
+</html>

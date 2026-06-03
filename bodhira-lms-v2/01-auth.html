@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bodhira LMS — 01 · Authentication</title>
+<link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+
+<div class="page-header">
+  <div class="logo">
+    <div class="logo-mark">🧠</div>
+    <div>
+      <h1>01 · Authentication</h1>
+      <p>6 screens — splash, onboarding &amp; role selection</p>
+    </div>
+  </div>
+  <a class="back-link" href="index.html">← All modules</a>
+</div>
+
+<div class="module-nav">
+  <a href="index.html">Home</a>
+  <a href="01-auth.html" class="active">01 Auth</a>
+  <a href="02-student-home.html">02 Student Home</a>
+  <a href="03-student-learning.html">03 Learning</a>
+  <a href="04-student-ai.html">04 AI Features</a>
+  <a href="05-student-quiz.html">05 Quiz</a>
+  <a href="06-student-profile.html">06 Profile</a>
+  <a href="07-teacher.html">07 Teacher</a>
+  <a href="08-parent.html">08 Parent</a>
+  <a href="09-admin.html">09 Admin</a>
+  <a href="10-superadmin.html">10 Super Admin</a>
+  <a href="11-content.html">11 Content</a>
+  <a href="12-settings.html">12 Settings</a>
+</div>
+
+<div class="screens-grid">
+
+  <!-- 1.1 SPLASH -->
+  <div class="screen-wrap">
+    <div class="screen-label">1.1 Splash Screen</div>
+    <div class="phone">
+      <div class="screen hero-grad" style="align-items:center;justify-content:center;">
+        <div class="status-bar dark"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:0 28px;text-align:center;">
+          <div style="width:104px;height:104px;border-radius:30px;background:linear-gradient(145deg,rgba(196,149,96,.28),rgba(196,149,96,.08));border:1.5px solid rgba(196,149,96,.45);display:flex;align-items:center;justify-content:center;font-size:50px;box-shadow:0 0 0 12px rgba(196,149,96,.08),0 0 0 24px rgba(196,149,96,.04),0 24px 60px rgba(42,14,19,.5);">🧠</div>
+          <div>
+            <div style="font-size:44px;font-weight:900;letter-spacing:-0.03em;font-family:'Poppins',sans-serif;color:#F5E8D0;">Bodhira</div>
+            <div style="font-size:11px;letter-spacing:4px;margin-top:6px;font-weight:700;color:#C49560;">AI-POWERED LEARNING</div>
+          </div>
+          <div class="steps"><div class="dot"></div><div class="dot"></div><div class="dot active"></div></div>
+        </div>
+        <div style="padding:0 28px 46px;text-align:center;">
+          <div style="font-size:11px;font-weight:600;color:rgba(196,149,96,.6);letter-spacing:.5px;">v3.0.0 · AI Edition</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1.2 WELCOME -->
+  <div class="screen-wrap">
+    <div class="screen-label">1.2 Welcome &amp; Onboarding</div>
+    <div class="phone">
+      <div class="screen hero-grad">
+        <div class="status-bar dark"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div style="flex:1;display:flex;flex-direction:column;padding:20px 20px 0;gap:12px;">
+          <div style="font-size:10px;font-weight:700;letter-spacing:3px;color:rgba(196,149,96,.7);margin-top:4px;">WELCOME TO BODHIRA</div>
+          <div style="font-size:30px;font-weight:900;letter-spacing:-0.02em;line-height:1.1;font-family:'Poppins',sans-serif;color:#F5E8D0;">Learn smarter<br/>with AI by<br/>your side 🚀</div>
+          <div style="font-size:12px;color:rgba(245,232,208,.8);line-height:1.65;margin-top:2px;">India's most advanced AI-powered LMS. Personalised paths, instant doubt solving, real-time analytics.</div>
+          <div style="display:flex;flex-direction:column;gap:8px;margin-top:4px;">
+            <div style="background:rgba(196,149,96,.12);border:1px solid rgba(196,149,96,.25);border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:12px;">
+              <div style="font-size:22px;">🤖</div>
+              <div><div style="font-size:12px;font-weight:700;color:#F5E8D0;">AI Doubt Solver</div><div style="font-size:11px;color:rgba(245,232,208,.65);">Answers any doubt in seconds</div></div>
+            </div>
+            <div style="background:rgba(196,149,96,.12);border:1px solid rgba(196,149,96,.25);border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:12px;">
+              <div style="font-size:22px;">📊</div>
+              <div><div style="font-size:12px;font-weight:700;color:#F5E8D0;">Smart Analytics</div><div style="font-size:11px;color:rgba(245,232,208,.65);">Track every detail of progress</div></div>
+            </div>
+            <div style="background:rgba(196,149,96,.12);border:1px solid rgba(196,149,96,.25);border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:12px;">
+              <div style="font-size:22px;">🏆</div>
+              <div><div style="font-size:12px;font-weight:700;color:#F5E8D0;">Gamified Learning</div><div style="font-size:11px;color:rgba(245,232,208,.65);">Earn badges, streaks &amp; rewards</div></div>
+            </div>
+          </div>
+        </div>
+        <div style="padding:0 16px 24px;display:flex;flex-direction:column;gap:8px;">
+          <button class="btn" style="background:#C49560;color:#2A0E13;font-weight:800;box-shadow:0 6px 20px rgba(196,149,96,.4);">Get Started Free →</button>
+          <button class="btn" style="background:rgba(196,149,96,.14);color:#F5E8D0;border:1px solid rgba(196,149,96,.3);">I already have an account</button>
+          <div style="font-size:10px;text-align:center;color:rgba(245,232,208,.5);margin-top:2px;">By continuing you agree to our Terms &amp; Privacy Policy</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1.3 LOGIN -->
+  <div class="screen-wrap">
+    <div class="screen-label">1.3 Login</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div style="height:110px;background:linear-gradient(155deg,#1A0A0C,#2A0E13 50%,#3D1520);display:flex;align-items:center;padding:0 20px;gap:12px;flex-shrink:0;position:relative;overflow:hidden;">
+          <div style="position:absolute;inset:0;background:radial-gradient(60% 80% at 100% 0%,rgba(196,149,96,.45),transparent 60%);pointer-events:none;"></div>
+          <div style="width:44px;height:44px;border-radius:14px;background:rgba(196,149,96,.2);border:1px solid rgba(196,149,96,.35);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;position:relative;">🧠</div>
+          <div style="position:relative;">
+            <div style="font-size:20px;font-weight:900;color:#F5E8D0;font-family:'Poppins',sans-serif;letter-spacing:-0.02em;">Bodhira LMS</div>
+            <div style="font-size:10px;color:rgba(196,149,96,.75);font-weight:600;letter-spacing:.5px;">AI-Powered Learning Platform</div>
+          </div>
+        </div>
+        <div class="screen-body" style="padding:20px 16px 16px;">
+          <div style="font-size:22px;font-weight:800;letter-spacing:-0.02em;margin-bottom:3px;">Welcome back 👋</div>
+          <div style="font-size:12px;color:var(--text-2);margin-bottom:18px;">Sign in to continue your learning journey</div>
+          <div class="input-wrap focused">
+            <div class="input-label">EMAIL ADDRESS</div>
+            <div class="input-value">arjun.sharma@student.com</div>
+          </div>
+          <div class="input-wrap" style="margin-bottom:6px;">
+            <div class="input-label">PASSWORD</div>
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <div class="input-value">••••••••••</div>
+              <div style="font-size:11px;color:var(--primary);font-weight:600;">Show</div>
+            </div>
+          </div>
+          <div style="text-align:right;margin-bottom:18px;"><span style="font-size:11px;color:var(--primary);font-weight:700;">Forgot password?</span></div>
+          <button class="btn btn-primary" style="margin-bottom:16px;">Sign In →</button>
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+            <div style="flex:1;height:1px;background:var(--border);"></div>
+            <div style="font-size:11px;color:var(--text-3);">or continue with</div>
+            <div style="flex:1;height:1px;background:var(--border);"></div>
+          </div>
+          <div class="grid-2" style="margin-bottom:20px;">
+            <button class="btn btn-ghost" style="border:1px solid var(--border);font-size:12px;gap:6px;"><span>🔵</span> Google</button>
+            <button class="btn btn-ghost" style="border:1px solid var(--border);font-size:12px;gap:6px;"><span>🪟</span> Microsoft</button>
+          </div>
+          <div style="text-align:center;font-size:12px;color:var(--text-2);">Don't have an account? <span style="color:var(--primary);font-weight:700;">Sign up free</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1.4 SIGN UP -->
+  <div class="screen-wrap">
+    <div class="screen-label">1.4 Create Account</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar no-bg" style="padding-top:10px;">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span style="font-size:16px;font-weight:800;">Create Account</span>
+          <div style="width:36px;"></div>
+        </div>
+        <div class="screen-body">
+          <div style="font-size:12px;color:var(--text-2);margin-bottom:16px;">Join 2 million+ students learning smarter with AI</div>
+          <div class="input-wrap"><div class="input-label">FULL NAME</div><div class="input-value">Arjun Sharma</div></div>
+          <div class="input-wrap"><div class="input-label">EMAIL ADDRESS</div><div class="input-value">arjun.sharma@gmail.com</div></div>
+          <div class="input-wrap">
+            <div class="input-label">MOBILE NUMBER</div>
+            <div style="display:flex;align-items:center;gap:8px;"><span style="font-size:13px;font-weight:600;color:var(--text-2);">🇮🇳 +91</span><div class="input-value">98765 43210</div></div>
+          </div>
+          <div class="input-wrap focused">
+            <div class="input-label">CLASS / GRADE</div>
+            <div style="display:flex;align-items:center;justify-content:space-between;"><div class="input-value">Class 11 — Science</div><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" stroke-width="2" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></div>
+          </div>
+          <div class="input-wrap" style="margin-bottom:6px;"><div class="input-label">SET PASSWORD</div><div class="input-value">••••••••••</div></div>
+          <div style="margin-bottom:14px;">
+            <div style="display:flex;gap:4px;margin-bottom:5px;">
+              <div style="flex:1;height:3px;border-radius:2px;background:#C49560;"></div>
+              <div style="flex:1;height:3px;border-radius:2px;background:#C49560;"></div>
+              <div style="flex:1;height:3px;border-radius:2px;background:#F5C069;"></div>
+              <div style="flex:1;height:3px;border-radius:2px;background:var(--border);"></div>
+            </div>
+            <div style="font-size:10px;color:var(--text-3);">Strength: <span style="color:#C47A20;font-weight:700;">Medium</span></div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:10px;">
+            <div style="width:18px;height:18px;border-radius:5px;background:#C49560;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#2A0E13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <div style="font-size:11px;color:var(--text-2);line-height:1.55;">I agree to the <span style="color:var(--primary);font-weight:700;">Terms of Service</span> and <span style="color:var(--primary);font-weight:700;">Privacy Policy</span></div>
+          </div>
+        </div>
+        <div class="bottom-cta">
+          <button class="btn btn-primary">Create Account →</button>
+          <div style="text-align:center;font-size:11px;color:var(--text-2);">Already have an account? <span style="color:var(--primary);font-weight:700;">Sign In</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1.5 OTP — PROFESSIONAL 4-BOX -->
+  <div class="screen-wrap">
+    <div class="screen-label">1.5 OTP Verification</div>
+    <div class="phone">
+      <div class="screen" style="background:#FEFAF6;">
+
+        <!-- ── Status bar ── -->
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+
+        <!-- ── Top nav bar ── -->
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:6px 16px 10px;flex-shrink:0;">
+          <div style="width:34px;height:34px;border-radius:10px;background:#fff;border:1px solid #E8D4B8;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(42,14,19,.06);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2A0E13" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          </div>
+          <div style="font-size:14px;font-weight:800;color:#1A0A0C;letter-spacing:-0.01em;">Verify Account</div>
+          <div style="width:34px;"></div>
+        </div>
+
+        <!-- ── Step progress ── -->
+        <div style="padding:0 20px 18px;flex-shrink:0;">
+          <div style="display:flex;align-items:center;gap:4px;">
+            <div style="flex:1;height:3px;border-radius:2px;background:#C49560;"></div>
+            <div style="flex:1;height:3px;border-radius:2px;background:#C49560;"></div>
+            <div style="flex:1;height:3px;border-radius:2px;background:#C49560;"></div>
+            <div style="flex:1;height:3px;border-radius:2px;background:#E8D4B8;"></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;margin-top:5px;">
+            <span style="font-size:9px;font-weight:700;color:#C49560;letter-spacing:.3px;">STEP 3 OF 4</span>
+            <span style="font-size:9px;font-weight:600;color:#A8896A;letter-spacing:.3px;">PHONE VERIFICATION</span>
+          </div>
+        </div>
+
+        <!-- ── Main content ── -->
+        <div style="flex:1;display:flex;flex-direction:column;padding:0 22px;gap:0;">
+
+          <!-- Heading block -->
+          <div style="margin-bottom:18px;">
+            <div style="font-size:22px;font-weight:900;color:#1A0A0C;letter-spacing:-0.02em;line-height:1.15;font-family:'Poppins',sans-serif;">Enter OTP</div>
+            <div style="font-size:12px;color:#6B4A38;margin-top:5px;line-height:1.6;">A 4-digit code was sent to your mobile number</div>
+          </div>
+
+          <!-- Phone number row -->
+          <div style="background:#fff;border:1px solid #E8D4B8;border-radius:12px;padding:11px 14px;display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;box-shadow:0 1px 4px rgba(42,14,19,.05);">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <div style="width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#2A0E13,#52202E);display:flex;align-items:center;justify-content:center;font-size:16px;">📱</div>
+              <div>
+                <div style="font-size:10px;font-weight:700;color:#A8896A;letter-spacing:.4px;margin-bottom:1px;">SENT TO</div>
+                <div style="font-size:13px;font-weight:800;color:#1A0A0C;letter-spacing:.3px;">+91 98765&nbsp;43210</div>
+              </div>
+            </div>
+            <div style="font-size:11px;font-weight:700;color:#C49560;border-bottom:1px dashed rgba(196,149,96,.4);cursor:pointer;padding-bottom:1px;">Edit</div>
+          </div>
+
+          <!-- ── 4 OTP Boxes — compact & clean ── -->
+          <div style="display:flex;gap:10px;justify-content:center;margin-bottom:24px;">
+
+            <!-- Box 1 — filled -->
+            <div style="position:relative;display:flex;flex-direction:column;align-items:center;gap:0;">
+              <div style="width:52px;height:58px;background:#fff;border:1.5px solid #C49560;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;font-family:'Poppins',sans-serif;color:#2A0E13;box-shadow:0 2px 8px rgba(196,149,96,.18);letter-spacing:0;">8</div>
+            </div>
+
+            <!-- Box 2 — filled -->
+            <div style="position:relative;display:flex;flex-direction:column;align-items:center;gap:0;">
+              <div style="width:52px;height:58px;background:#fff;border:1.5px solid #C49560;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;font-family:'Poppins',sans-serif;color:#2A0E13;box-shadow:0 2px 8px rgba(196,149,96,.18);">4</div>
+            </div>
+
+            <!-- Box 3 — active/focused (cursor blinking line) -->
+            <div style="position:relative;display:flex;flex-direction:column;align-items:center;gap:0;">
+              <div style="width:52px;height:58px;background:#fff;border:2px solid #C49560;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;font-family:'Poppins',sans-serif;color:#2A0E13;box-shadow:0 0 0 3px rgba(196,149,96,.15),0 2px 8px rgba(196,149,96,.14);position:relative;">
+                <!-- blinking cursor line -->
+                <div style="width:1.5px;height:24px;background:#C49560;border-radius:1px;opacity:.85;"></div>
+              </div>
+            </div>
+
+            <!-- Box 4 — empty -->
+            <div style="position:relative;display:flex;flex-direction:column;align-items:center;gap:0;">
+              <div style="width:52px;height:58px;background:#fff;border:1.5px solid #E8D4B8;border-radius:12px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 3px rgba(42,14,19,.04);"></div>
+            </div>
+
+          </div>
+
+          <!-- Timer row -->
+          <div style="display:flex;align-items:center;justify-content:center;gap:16px;margin-bottom:16px;">
+            <!-- Circular countdown arc (SVG) -->
+            <div style="position:relative;width:36px;height:36px;">
+              <svg width="36" height="36" viewBox="0 0 36 36" style="transform:rotate(-90deg);">
+                <circle cx="18" cy="18" r="15" fill="none" stroke="#E8D4B8" stroke-width="2.5"/>
+                <circle cx="18" cy="18" r="15" fill="none" stroke="#C49560" stroke-width="2.5" stroke-dasharray="94.2" stroke-dashoffset="23" stroke-linecap="round"/>
+              </svg>
+              <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:800;color:#A87840;">2:45</div>
+            </div>
+            <div style="text-align:left;">
+              <div style="font-size:12px;font-weight:700;color:#1A0A0C;">OTP expires in <span style="color:#C49560;">02:45</span></div>
+              <div style="font-size:10px;color:#A8896A;margin-top:1px;">Didn't receive it? <span style="color:#C49560;font-weight:700;cursor:pointer;border-bottom:1px dashed rgba(196,149,96,.4);">Resend</span></div>
+            </div>
+          </div>
+
+          <!-- Security badge -->
+          <div style="background:#fff;border:1px solid #E8D4B8;border-radius:10px;padding:9px 12px;display:flex;align-items:center;gap:8px;margin-bottom:4px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1A7A48" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <div style="font-size:10px;color:#6B4A38;line-height:1.4;">Secured by <strong style="color:#1A0A0C;">Bodhira LMS</strong> · OTP valid for 10 minutes only</div>
+          </div>
+
+        </div>
+
+        <!-- ── Bottom CTA ── -->
+        <div style="padding:10px 18px 22px;background:#FEFAF6;border-top:1px solid #F3E9D8;flex-shrink:0;">
+          <button style="width:100%;height:48px;background:#C49560;color:#2A0E13;font-size:14px;font-weight:800;border:none;border-radius:13px;cursor:pointer;letter-spacing:.2px;font-family:'Poppins',sans-serif;box-shadow:0 4px 16px rgba(196,149,96,.35);">Verify &amp; Continue →</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- 1.6 ROLE SELECTION -->
+  <div class="screen-wrap">
+    <div class="screen-label">1.6 Choose Your Role</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="screen-body" style="padding:22px 16px 16px;">
+          <div style="font-size:24px;font-weight:900;letter-spacing:-0.02em;margin-bottom:4px;font-family:'Poppins',sans-serif;">Who are you? 👋</div>
+          <div style="font-size:12px;color:var(--text-2);margin-bottom:20px;line-height:1.5;">Choose your role to unlock the right learning experience</div>
+
+          <!-- Student SELECTED -->
+          <div style="background:var(--primary-light);border:2.5px solid #C49560;border-radius:18px;padding:16px;margin-bottom:10px;display:flex;align-items:center;gap:14px;">
+            <div style="width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,#2A0E13,#52202E);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;box-shadow:0 4px 14px rgba(42,14,19,.25);">🎓</div>
+            <div style="flex:1;"><div style="font-size:15px;font-weight:800;color:#2A0E13;">Student</div><div style="font-size:11px;color:var(--text-2);margin-top:1px;">Access courses, quizzes &amp; AI tutor</div></div>
+            <div style="width:24px;height:24px;border-radius:50%;background:#C49560;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#2A0E13" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          </div>
+
+          <div style="background:#fff;border:1.5px solid var(--border);border-radius:18px;padding:16px;margin-bottom:10px;display:flex;align-items:center;gap:14px;">
+            <div style="width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,#EFF6FF,#BFDBFE);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;">👨‍🏫</div>
+            <div style="flex:1;"><div style="font-size:15px;font-weight:700;">Teacher</div><div style="font-size:11px;color:var(--text-2);margin-top:1px;">Manage classes, create &amp; grade</div></div>
+            <div style="width:24px;height:24px;border-radius:50%;border:2px solid var(--border);flex-shrink:0;"></div>
+          </div>
+          <div style="background:#fff;border:1.5px solid var(--border);border-radius:18px;padding:16px;margin-bottom:10px;display:flex;align-items:center;gap:14px;">
+            <div style="width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,#FDF4FF,#F5D0FE);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;">👨‍👩‍👧</div>
+            <div style="flex:1;"><div style="font-size:15px;font-weight:700;">Parent</div><div style="font-size:11px;color:var(--text-2);margin-top:1px;">Monitor child's progress &amp; reports</div></div>
+            <div style="width:24px;height:24px;border-radius:50%;border:2px solid var(--border);flex-shrink:0;"></div>
+          </div>
+          <div style="background:#fff;border:1.5px solid var(--border);border-radius:18px;padding:16px;display:flex;align-items:center;gap:14px;">
+            <div style="width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,#F0FDF4,#BBF7D0);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0;">🏫</div>
+            <div style="flex:1;"><div style="font-size:15px;font-weight:700;">School Admin</div><div style="font-size:11px;color:var(--text-2);margin-top:1px;">Manage school, users &amp; analytics</div></div>
+            <div style="width:24px;height:24px;border-radius:50%;border:2px solid var(--border);flex-shrink:0;"></div>
+          </div>
+        </div>
+        <div class="bottom-cta">
+          <button class="btn btn-primary">Continue as Student →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="assets/download.js"></script>
+</body>
+</html>

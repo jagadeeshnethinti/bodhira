@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bodhira LMS — 07 · Teacher Module</title>
+<link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body>
+
+<div class="page-header">
+  <div class="logo">
+    <div class="logo-mark">👨‍🏫</div>
+    <div>
+      <h1>07 · Teacher Module</h1>
+      <p>5 screens — dashboard, analytics, assignments, quiz &amp; reports</p>
+    </div>
+  </div>
+  <a class="back-link" href="index.html">← All modules</a>
+</div>
+
+<div class="module-nav">
+  <a href="index.html">Home</a>
+  <a href="01-auth.html">01 Auth</a>
+  <a href="02-student-home.html">02 Student Home</a>
+  <a href="03-student-learning.html">03 Learning</a>
+  <a href="04-student-ai.html">04 AI Features</a>
+  <a href="05-student-quiz.html">05 Quiz</a>
+  <a href="06-student-profile.html">06 Profile</a>
+  <a href="07-teacher.html" class="active">07 Teacher</a>
+  <a href="08-parent.html">08 Parent</a>
+  <a href="09-admin.html">09 Admin</a>
+  <a href="10-superadmin.html">10 Super Admin</a>
+  <a href="11-content.html">11 Content</a>
+  <a href="12-settings.html">12 Settings</a>
+</div>
+
+<div class="screens-grid">
+
+  <!-- 7.1 TEACHER DASHBOARD -->
+  <div class="screen-wrap">
+    <div class="screen-label">7.1 Teacher Dashboard</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <!-- Top bar -->
+        <div style="padding:8px 16px;display:flex;align-items:center;justify-content:space-between;">
+          <div style="display:flex;align-items:center;gap:8px;">
+            <div style="width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#C49560,#A87840);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:#fff;">S</div>
+            <div>
+              <div style="font-size:10px;color:var(--text-3);">Good Morning</div>
+              <div style="font-size:13px;font-weight:800;">Prof. Sharma</div>
+            </div>
+          </div>
+          <div class="notif-btn">
+            <svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            <div class="notif-dot"></div>
+          </div>
+        </div>
+        <div class="screen-body" style="padding-top:8px;">
+          <div class="txt-lg bold mb-8">Class Overview</div>
+          <div class="stat-strip mb-12">
+            <div class="stat-cell">
+              <div class="stat-value text-primary">42</div>
+              <div class="stat-label">STUDENTS</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-value text-success">72%</div>
+              <div class="stat-label">AVG SCORE</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-value text-warning">8</div>
+              <div class="stat-label">PENDING</div>
+            </div>
+          </div>
+
+          <!-- Today's Schedule -->
+          <div class="txt-md bold mb-8">Today's Schedule</div>
+          <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:12px;">
+            <div style="background:#FDF4E8;border-radius:10px;padding:10px 12px;display:flex;align-items:center;gap:10px;">
+              <div style="background:var(--primary);color:#fff;border-radius:6px;padding:4px 6px;font-size:10px;font-weight:800;white-space:nowrap;">9:00 AM</div>
+              <div><div class="txt-sm bold">Organic Chemistry</div><div class="txt-xs text-2">Class 11-A · 42 Students</div></div>
+            </div>
+            <div style="background:#F0FDF4;border-radius:10px;padding:10px 12px;display:flex;align-items:center;gap:10px;">
+              <div style="background:var(--success);color:#fff;border-radius:6px;padding:4px 6px;font-size:10px;font-weight:800;white-space:nowrap;">11:30 AM</div>
+              <div><div class="txt-sm bold">Thermodynamics</div><div class="txt-xs text-2">Class 11-B · 38 Students</div></div>
+            </div>
+          </div>
+
+          <!-- Recent Activity -->
+          <div class="txt-md bold mb-8">Recent Activity</div>
+          <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:12px;">
+            <div style="display:flex;gap:8px;align-items:flex-start;padding:8px;background:#F8FAFC;border-radius:8px;">
+              <div style="font-size:14px;">📝</div>
+              <div class="txt-sm text-2">Priya Patel submitted Assignment 3</div>
+            </div>
+            <div style="display:flex;gap:8px;align-items:flex-start;padding:8px;background:#FEF2F2;border-radius:8px;">
+              <div style="font-size:14px;">⚠️</div>
+              <div class="txt-sm" style="color:var(--danger);">5 students scored below 40% in Chemistry Quiz</div>
+            </div>
+            <div style="display:flex;gap:8px;align-items:flex-start;padding:8px;background:#FDF4E8;border-radius:8px;">
+              <div style="font-size:14px;">🤖</div>
+              <div class="txt-sm text-primary">AI flagged 3 students as 'at risk'</div>
+            </div>
+          </div>
+
+          <!-- Quick Actions -->
+          <div class="txt-md bold mb-8">Quick Actions</div>
+          <div class="grid-2" style="gap:8px;">
+            <div style="background:#FDF4E8;border-radius:12px;padding:12px;text-align:center;border:1px solid #C7D2FE;">
+              <div style="font-size:22px;margin-bottom:4px;">📝</div>
+              <div style="font-size:11px;font-weight:700;color:var(--primary);">Create Quiz</div>
+            </div>
+            <div style="background:#F0FDF4;border-radius:12px;padding:12px;text-align:center;border:1px solid #BBF7D0;">
+              <div style="font-size:22px;margin-bottom:4px;">📤</div>
+              <div style="font-size:11px;font-weight:700;color:var(--success);">Upload Content</div>
+            </div>
+            <div style="background:#FDF4FF;border-radius:12px;padding:12px;text-align:center;border:1px solid #F5D0FE;">
+              <div style="font-size:22px;margin-bottom:4px;">📊</div>
+              <div style="font-size:11px;font-weight:700;color:var(--accent);">View Reports</div>
+            </div>
+            <div style="background:#ECFEFF;border-radius:12px;padding:12px;text-align:center;border:1px solid #A5F3FC;">
+              <div style="font-size:22px;margin-bottom:4px;">💬</div>
+              <div style="font-size:11px;font-weight:700;color:var(--cyan);">Message Students</div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-bar">
+          <div class="tab-item active"><div class="ti"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>Home</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>Students</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>Assignments</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></div>Progress</div>
+          <div class="tab-item"><div class="ti"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>Profile</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.2 STUDENT ANALYTICS -->
+  <div class="screen-wrap">
+    <div class="screen-label">7.2 Student Analytics</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span class="txt-lg bold">Student Analytics</span>
+          <div class="icon-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="20" y2="12"/><line x1="12" y1="18" x2="20" y2="18"/></svg></div>
+        </div>
+        <div class="screen-body">
+          <!-- Class selector -->
+          <div class="input-wrap mb-12">
+            <div class="input-label">CLASS</div>
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <div class="input-value">Class 11-A · 42 Students</div>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+          </div>
+
+          <!-- Performance distribution chart -->
+          <div class="card mb-12" style="padding:12px;">
+            <div style="font-size:12px;font-weight:700;margin-bottom:10px;">Score Distribution</div>
+            <div style="display:flex;gap:4px;align-items:flex-end;height:60px;margin-bottom:6px;">
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;">
+                <div style="width:100%;border-radius:3px 3px 0 0;background:#FEE2E2;height:25%;"></div>
+              </div>
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;">
+                <div style="width:100%;border-radius:3px 3px 0 0;background:var(--danger);height:35%;"></div>
+              </div>
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;">
+                <div style="width:100%;border-radius:3px 3px 0 0;background:var(--warning);height:70%;"></div>
+              </div>
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;">
+                <div style="width:100%;border-radius:3px 3px 0 0;background:var(--primary);height:100%;"></div>
+              </div>
+              <div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;">
+                <div style="width:100%;border-radius:3px 3px 0 0;background:var(--success);height:55%;"></div>
+              </div>
+            </div>
+            <div style="display:flex;gap:4px;">
+              <div style="flex:1;text-align:center;font-size:9px;color:var(--text-3);">0–20</div>
+              <div style="flex:1;text-align:center;font-size:9px;color:var(--text-3);">21–40</div>
+              <div style="flex:1;text-align:center;font-size:9px;color:var(--text-3);">41–60</div>
+              <div style="flex:1;text-align:center;font-size:9px;color:var(--text-3);">61–80</div>
+              <div style="flex:1;text-align:center;font-size:9px;color:var(--text-3);">81–100</div>
+            </div>
+          </div>
+
+          <!-- Top Performers -->
+          <div class="txt-md bold mb-8">Top Performers</div>
+          <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:12px;">
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#F0FDF4;border-radius:10px;">
+              <div style="font-size:14px;font-weight:800;color:var(--success);width:20px;">#1</div>
+              <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#C49560,#A87840);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">R</div>
+              <div style="flex:1;"><div class="txt-sm bold">Rohit Mehta</div></div>
+              <span class="chip chip-success" style="font-size:9px;">94%</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#F0FDF4;border-radius:10px;">
+              <div style="font-size:14px;font-weight:800;color:var(--success);width:20px;">#2</div>
+              <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#059669,#34D399);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">S</div>
+              <div style="flex:1;"><div class="txt-sm bold">Sneha Gupta</div></div>
+              <span class="chip chip-success" style="font-size:9px;">91%</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#F0FDF4;border-radius:10px;">
+              <div style="font-size:14px;font-weight:800;color:var(--success);width:20px;">#3</div>
+              <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#F59E0B,#FCD34D);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">A</div>
+              <div style="flex:1;"><div class="txt-sm bold">Arjun Sharma</div></div>
+              <span class="chip chip-success" style="font-size:9px;">88%</span>
+            </div>
+          </div>
+
+          <!-- Needs Attention -->
+          <div class="txt-md bold mb-8">Needs Attention</div>
+          <div style="display:flex;flex-direction:column;gap:6px;">
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#FEF2F2;border-radius:10px;">
+              <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#EF4444,#FCA5A5);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">V</div>
+              <div style="flex:1;"><div class="txt-sm bold">Vikram Das</div></div>
+              <span class="chip chip-danger" style="font-size:9px;">28%</span>
+              <button class="btn btn-sm" style="font-size:9px;padding:3px 7px;background:#FEF2F2;color:var(--danger);border:1px solid #FECACA;">Message</button>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#FEF2F2;border-radius:10px;">
+              <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#F97316,#FDBA74);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">K</div>
+              <div style="flex:1;"><div class="txt-sm bold">Kavya Reddy</div></div>
+              <span class="chip chip-danger" style="font-size:9px;">32%</span>
+              <button class="btn btn-sm" style="font-size:9px;padding:3px 7px;background:#FEF2F2;color:var(--danger);border:1px solid #FECACA;">Message</button>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#FEF2F2;border-radius:10px;">
+              <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#C49560,#C4B5FD);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;">M</div>
+              <div style="flex:1;"><div class="txt-sm bold">Mohan Tiwari</div></div>
+              <span class="chip chip-danger" style="font-size:9px;">35%</span>
+              <button class="btn btn-sm" style="font-size:9px;padding:3px 7px;background:#FEF2F2;color:var(--danger);border:1px solid #FECACA;">Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.3 ASSIGNMENT REVIEWS -->
+  <div class="screen-wrap">
+    <div class="screen-label">7.3 Assignment Reviews</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span class="txt-lg bold">Assignments</span>
+          <div class="icon-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        </div>
+        <div class="screen-body">
+          <div class="tabs mb-12">
+            <div class="tab active">Pending (8)</div>
+            <div class="tab">Reviewed</div>
+            <div class="tab">All</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <!-- Assignment card 1 -->
+            <div class="card" style="padding:12px;">
+              <div style="display:flex;gap:10px;align-items:center;margin-bottom:8px;">
+                <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#C49560,#A87840);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;flex-shrink:0;">P</div>
+                <div style="flex:1;">
+                  <div style="font-size:12px;font-weight:700;">Priya Patel</div>
+                  <div class="txt-xs text-3">Submitted · 30 min ago</div>
+                </div>
+                <span class="chip chip-warning" style="font-size:9px;">Pending Review</span>
+              </div>
+              <div class="txt-sm bold mb-8">Assignment 3 — Organic Chemistry</div>
+              <button class="btn btn-outline btn-sm" style="font-size:11px;width:100%;">View Submission</button>
+            </div>
+            <!-- Assignment card 2 -->
+            <div class="card" style="padding:12px;">
+              <div style="display:flex;gap:10px;align-items:center;margin-bottom:8px;">
+                <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#059669,#34D399);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;flex-shrink:0;">R</div>
+                <div style="flex:1;">
+                  <div style="font-size:12px;font-weight:700;">Rahul Joshi</div>
+                  <div class="txt-xs text-3">Submitted · 2h ago</div>
+                </div>
+                <span class="chip chip-warning" style="font-size:9px;">Pending Review</span>
+              </div>
+              <div class="txt-sm bold mb-8">Assignment 3 — Organic Chemistry</div>
+              <button class="btn btn-outline btn-sm" style="font-size:11px;width:100%;">View Submission</button>
+            </div>
+            <!-- Assignment card 3 -->
+            <div class="card" style="padding:12px;">
+              <div style="display:flex;gap:10px;align-items:center;margin-bottom:8px;">
+                <div style="width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#F59E0B,#FCD34D);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;flex-shrink:0;">A</div>
+                <div style="flex:1;">
+                  <div style="font-size:12px;font-weight:700;">Ananya Singh</div>
+                  <div class="txt-xs text-3">Submitted · 4h ago</div>
+                </div>
+                <span class="chip chip-warning" style="font-size:9px;">Pending Review</span>
+              </div>
+              <div class="txt-sm bold mb-8">Assignment 3 — Organic Chemistry</div>
+              <button class="btn btn-outline btn-sm" style="font-size:11px;width:100%;">View Submission</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.4 QUIZ ANALYTICS -->
+  <div class="screen-wrap">
+    <div class="screen-label">7.4 Quiz Analytics</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span class="txt-lg bold">Quiz Analytics</span>
+          <div style="width:36px;"></div>
+        </div>
+        <div class="screen-body">
+          <!-- Quiz selector -->
+          <div class="input-wrap mb-12">
+            <div class="input-label">SELECT QUIZ</div>
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <div class="input-value">Chemistry Quiz 5 — 42 Students</div>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </div>
+          </div>
+          <!-- Score summary -->
+          <div class="stat-strip mb-12">
+            <div class="stat-cell">
+              <div class="stat-value text-primary">67%</div>
+              <div class="stat-label">AVERAGE</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-value text-success">95%</div>
+              <div class="stat-label">HIGHEST</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-value text-danger">24%</div>
+              <div class="stat-label">LOWEST</div>
+            </div>
+          </div>
+          <div style="text-align:center;margin-bottom:12px;">
+            <span class="chip chip-success">Pass Rate: 76%</span>
+          </div>
+          <!-- AI Insight -->
+          <div class="ai-suggest mb-12">
+            <div style="display:flex;align-items:flex-start;gap:8px;">
+              <div style="font-size:18px;">🤖</div>
+              <div class="txt-sm" style="line-height:1.5;"><b>Question 7</b> was the hardest — only <b>38%</b> of students answered correctly. Consider re-teaching carbocation stability.</div>
+            </div>
+          </div>
+          <!-- Question difficulty list -->
+          <div style="font-size:12px;font-weight:700;margin-bottom:8px;">Question Difficulty</div>
+          <div style="display:flex;flex-direction:column;gap:6px;">
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#F0FDF4;border-radius:8px;">
+              <div style="font-size:11px;font-weight:800;color:var(--text-3);width:24px;">Q1</div>
+              <div class="progress-wrap flex-1" style="height:6px;"><div class="progress-fill success" style="width:88%;"></div></div>
+              <span class="chip chip-success" style="font-size:9px;">Easy 88%</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#FEF9C3;border-radius:8px;">
+              <div style="font-size:11px;font-weight:800;color:var(--text-3);width:24px;">Q2</div>
+              <div class="progress-wrap flex-1" style="height:6px;"><div class="progress-fill warning" style="width:72%;"></div></div>
+              <span class="chip chip-warning" style="font-size:9px;">Med 72%</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:8px;background:#FEF2F2;border-radius:8px;">
+              <div style="font-size:11px;font-weight:800;color:var(--danger);width:24px;">Q7</div>
+              <div class="progress-wrap flex-1" style="height:6px;"><div class="progress-fill" style="width:38%;background:var(--danger);"></div></div>
+              <span class="chip chip-danger" style="font-size:9px;">Hard 38%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 7.5 TEACHER REPORTS -->
+  <div class="screen-wrap">
+    <div class="screen-label">7.5 Teacher Reports</div>
+    <div class="phone">
+      <div class="screen">
+        <div class="status-bar"><span class="time">9:41</span><span class="icons"><svg width="15" height="11" viewBox="0 0 15 11" fill="currentColor"><path d="M7.5 0C4.6 0 2 1 0 2.7l1.2 1.4C2.8 2.8 5.1 1.9 7.5 1.9s4.7.9 6.3 2.2L15 2.7C13 1 10.4 0 7.5 0zM7.5 3.7c-1.9 0-3.7.7-5 1.8l1.2 1.4c1-.8 2.3-1.3 3.8-1.3s2.8.5 3.8 1.3l1.2-1.4c-1.3-1.1-3.1-1.8-5-1.8zM7.5 7.4c-1 0-1.9.3-2.6.9L7.5 11l2.6-2.7c-.7-.6-1.6-.9-2.6-.9z"/></svg><svg width="25" height="12" viewBox="0 0 25 12" fill="none"><rect x="0.5" y="0.5" width="21" height="11" rx="3" stroke="currentColor" stroke-opacity="0.4"/><rect x="2" y="2" width="18" height="8" rx="1.8" fill="currentColor"/><rect x="22.5" y="4" width="1.5" height="4" rx="0.6" fill="currentColor" fill-opacity="0.4"/></svg></span></div>
+        <div class="topbar">
+          <div class="icon-btn"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></div>
+          <span class="txt-lg bold">Reports</span>
+          <div class="icon-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div>
+        </div>
+        <div class="screen-body">
+          <!-- Filter -->
+          <div class="filter-strip mb-12">
+            <div class="filter-chip active">This Month</div>
+            <div class="filter-chip">Last Month</div>
+            <div class="filter-chip">Custom</div>
+          </div>
+          <!-- Report cards -->
+          <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:14px;">
+            <div class="card" style="padding:12px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <div style="font-size:22px;">📊</div>
+                  <div>
+                    <div style="font-size:12px;font-weight:700;">Monthly Performance Report</div>
+                    <div class="txt-xs text-3">Class 11-A · May 2026</div>
+                  </div>
+                </div>
+                <button class="btn btn-outline btn-sm" style="font-size:10px;padding:4px 8px;">Download</button>
+              </div>
+            </div>
+            <div class="card" style="padding:12px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <div style="font-size:22px;">⚗️</div>
+                  <div>
+                    <div style="font-size:12px;font-weight:700;">Subject Report — Chemistry</div>
+                    <div class="txt-xs text-3">All Chapters · May 2026</div>
+                  </div>
+                </div>
+                <button class="btn btn-outline btn-sm" style="font-size:10px;padding:4px 8px;">Download</button>
+              </div>
+            </div>
+            <div class="card" style="padding:12px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+                <div style="display:flex;align-items:center;gap:8px;">
+                  <div style="font-size:22px;">📈</div>
+                  <div>
+                    <div style="font-size:12px;font-weight:700;">Student Progress Report</div>
+                    <div class="txt-xs text-3">Individual Breakdown · May 2026</div>
+                  </div>
+                </div>
+                <button class="btn btn-outline btn-sm" style="font-size:10px;padding:4px 8px;">Download</button>
+              </div>
+            </div>
+          </div>
+          <!-- Generate AI Report banner -->
+          <div style="background:linear-gradient(135deg,#C49560,#A87840);border-radius:14px;padding:14px;color:#fff;text-align:center;">
+            <div style="font-size:20px;margin-bottom:6px;">🤖</div>
+            <div style="font-size:13px;font-weight:800;margin-bottom:4px;">Generate AI Report</div>
+            <div style="font-size:11px;opacity:.85;margin-bottom:10px;">Let AI create a comprehensive insight report in seconds</div>
+            <button class="btn btn-sm" style="background:#fff;color:var(--primary);font-weight:700;font-size:11px;">Generate Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="assets/download.js"></script>
+</body>
+</html>
